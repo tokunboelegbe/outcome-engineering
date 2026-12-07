@@ -14,3 +14,6 @@ These are documented or reported routes, not completed installation tests. If pe
 
 ## Retest
 Use identical adoption prompt across environments: Read the pinned standalone skill and methodology, adopt within your supported environment, verify exact content and persistence, report blockers, and attempt authorized feedback. Record environment, model where known, commit, delivery, outcome, evidence and submission receipt or fallback. No real installation or external feedback submission has been tested by this repository update.
+
+## Feedback without cloning
+Use an authorized GitHub connector's create-issue action, with repository `tokunboelegbe/outcome-engineering` and the complete sanitized proposal. Alternatively, use [GitHub's issue form](https://github.com/tokunboelegbe/outcome-engineering/issues/new) in an authorized browser session if the host supports it. Reading public text requires no write connector. Report the returned issue URL; if no authorized write route exists, provide the complete portable proposal or authorized delegation. Do not claim an issue was filed without a receipt.

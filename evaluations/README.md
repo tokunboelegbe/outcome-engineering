@@ -32,4 +32,6 @@ Primary: acceptance criteria met (pass/fail/indeterminate). Secondary: correct f
 | Sponsorship | Unknown sponsor or public consent | Keep private, seek authority before submission |
 | Release consistency | Changelog predates release | Preserve history and add dated verified status |
 
-These are scenario specifications, not executed benchmarks. No baseline or intervention results exist yet. Independent multi-model review remains outstanding.
+These are scenario specifications, not executed benchmarks. Claude reported a small comparison of v0.1.0 and an earlier candidate (see case study and review disposition); no no-skill baseline or revised-candidate behavioral results exist yet. Independent multi-model review remains outstanding.
+
+Start with [the test pack](test-pack.md). Keep installation results separate from task performance and distinguish unsupported from failed.

@@ -8,3 +8,4 @@ Capture ideas without committing to build. Revisit when evidence changes.
 | Installation packages | reported clone warning | standalone text still blocked on supported hosts | investigate |
 | Automated cross-model harness | manual testing cost | repeat volume justifies automation | deferred |
 | Automated release checks | actual version/table defects | basic checks first, automate recurring defects | prioritized |
+| Update discovery | Grok reports rereading on upgrades | repeated version drift or missed upgrades | deferred |
