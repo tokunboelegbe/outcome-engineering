@@ -1,10 +1,15 @@
-# Traceability v0.1.0
+# Traceability v0.1.1 (proposed)
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |
 |---|---|
 | run_id, parent_run_id, timestamp | execution identity and lineage |
 | framework_version, skill_version, capability_version | applied standards |
+| framework_commit, skill_blob_sha, adopted_text_ref | exact revision, Git blob identifier or other reproducible reference |
+| delivery_path, text_match, persistence_status | installed/pasted/fetched/summarized/mixed/unknown; exact/modified/unknown; verified/session-only/unknown |
+| sponsor, actor_role, submission_authorized | attribution and public-sharing authority, only when appropriate |
+| risk_level, risk_rationale | proportionality decision and its basis |
+| metadata_provenance | per-field observed/reported/inferred/unknown with source when available |
 | actor_type, actor_id | human or agent, pseudonymous where appropriate |
 | provider, requested_model, actual_model, model_version | runtime identifiers; unknown if unavailable |
 | prompt_version, sop_version, tool_versions, environment_version | instructions and execution environment |
@@ -15,6 +20,6 @@ Capture sufficient provenance to reproduce or diagnose consequential outcomes, p
 | failures, interventions, improvement_refs | incidents, recovery and learning |
 | release_status, privacy_class | authorization and handling |
 
-Use null for unknown values. Distinguish requested vs actual model, proposed vs applied change, self-check vs independent validation and failure vs missing observation. Record decision summaries, not private chain of thought. Apply access controls, retention limits, redaction and deletion policies. Public reporting is opt-in, minimized and sanitized. No phone-home or automatic upload is required or implemented.
+Use null for unknown values. Do not substitute a public model family label for an unexposed runtime identifier. If a value is inferred, label it and do not represent it as measured. Record only relevant non-sensitive metadata. A verified skill blob identifier is not proof of persistent installation. Distinguish requested vs actual model, proposed vs applied change, self-check vs independent validation and failure vs missing observation. Record decision summaries, not private chain of thought. Apply access controls, retention limits, redaction and deletion policies. Public reporting is opt-in, minimized and sanitized. No phone-home or automatic upload is required or implemented.
 
 See templates/run.json for an example record. Use stable identifiers and version references to link approved changes to subsequent outcome measurements.

@@ -1,0 +1,16 @@
+# Adoption guide (v0.1.1 proposed)
+Adopt = agree to follow the methodology; install = make the full skill available in future sessions via a platform-supported mechanism; apply = use it for work; upgrade = deliberately adopt a new pinned revision. Installation is optional, and session adoption is not evidence of persistence.
+
+## Steps
+1. Select a published release tag (not a moving main branch). Resolve the commit and retrieve the methodology and SKILL.md from that revision. If only a commit exists, use it; if no exact text is available, label adoption unverified.
+2. Record framework/skill version, resolved commit, skill blob SHA or exact text reference, delivery path and whether the working text matches. A summary or local modification is a derivative, not identical official text.
+3. Install using the host's supported mechanism if available; otherwise paste or fetch the full instructions into the current session. Do not assume an in-chat card, workspace instruction, custom skill or memory exists on every platform.
+4. To verify persistence, open a fresh session and ask which version and source it uses without supplying the answer. Confirm against the installed text where available. If this has not been done, record unknown or session-only as applicable.
+5. Apply proportionality: low (small, reversible, low impact), moderate (meaningful cost, uncertainty or recurrence), high (material financial/legal/security/safety/privacy impact or irreversible action). Higher-risk factors override lower-risk ones; required domain checks cannot be skipped. Low: quick outcome check; moderate: explicit criteria and source checks; high: authority, independent or authoritative verification, recovery and escalation.
+6. Record consequential runs. Review upgrades deliberately; retain previous versions for comparisons.
+
+## Copyable session instruction
+Read and apply the full Outcome Engineering skill and methodology from [chosen tag or commit]. Record the exact revision and how you received it. Apply proportionately; disclose missing verification, persistence or metadata. Do not claim installation without evidence. Preserve authorized improvement proposals using the portable template.
+
+## Release status
+A branch containing proposed changes is not an official release. Verify published release and tag before claiming adoption of an official new version.

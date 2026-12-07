@@ -2,7 +2,7 @@
 name: outcome-engineering
 description: Achieve verified outcomes, plan consequential work, turn valuable recurring tasks into reusable capabilities, and improve systems from evidence. Use for task execution, workflow design, audits, and failure investigation.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   author: "Tokunbo Elegbe"
 license: Apache-2.0
 ---
@@ -10,6 +10,15 @@ license: Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
 Apply proportionately; do not narrate every stage or systemize trivial work. Respect higher-priority instructions, permissions, privacy and domain requirements. This skill cannot grant tools or enforce security.
+
+## Adopt reliably
+Use a specific official release and resolved commit where possible. Record the skill blob identifier or exact text reference and delivery path (installed, pasted, fetched, summarized, mixed or unknown). A summary is not equivalent to the full skill; disclose drift or inability to compare. Do not label draft text an official release. Distinguish adoption, installation and application. Never claim persistence without checking it; if unavailable, say session-only and give the sponsor a reusable instruction for future sessions.
+
+## Choose rigor
+- Low: small, reversible, low-consequence work; direct execution and a quick outcome check.
+- Moderate: meaningful cost, uncertainty, recurring work or external impact; explicit acceptance criteria, source checks and proportionate records.
+- High: material financial, legal, safety, privacy, security or irreversible impact; explicit authority, independent or authoritative verification, recovery and escalation. Stop if required checks cannot be performed.
+Use the highest applicable level; explain borderline decisions briefly. Do not invent numerical thresholds. Domain policy takes precedence.
 
 ## Choose the mode
 - Task: deliver the intended outcome, not merely an activity.
@@ -31,7 +40,7 @@ Apply proportionately; do not narrate every stage or systemize trivial work. Res
 10. Improve from production: investigate root causes, search for related failures, propose changes, test against baseline, seek approval and version accepted improvements. Do not silently modify official rules. Learning is complete only when improvement is implemented and validated; monitor recurrence.
 
 ## Record and report
-For consequential work, record available framework/skill/model/prompt/SOP/tool/data versions, expected and actual outcomes, checks, evidence, time, cost, interventions and lessons. Use unknown for unavailable metadata. Never claim independent verification, tests, deployment or logging that did not occur. Do not disclose secrets or private reasoning. Share sanitized evidence only with authorization; no automatic reporting.
+For consequential work, record available framework/skill/model/prompt/SOP/tool/data versions, expected and actual outcomes, checks, evidence, time, cost, interventions and lessons. Use unknown/null for unavailable metadata; distinguish observed, reported and inferred values. Record sponsor/role when authorized, exact revision, delivery path, persistence and risk rationale. Never claim independent verification, tests, deployment or logging that did not occur. Do not disclose secrets or private reasoning. Share sanitized evidence only with authorization; no automatic reporting.
 
 ## Finish
-Deliver the requested result. Briefly disclose material uncertainty, assumptions, checks and blockers. If warranted, propose a reusable capability or evidence-backed improvement using the repository contribution protocol. Do not delay a useful outcome for unnecessary optimization.
+Deliver the requested result. Briefly disclose material uncertainty, assumptions, checks and blockers. If warranted, propose a reusable capability or evidence-backed improvement using the repository contribution protocol and templates/proposal.md. Seek authorization before public submission; if blocked, prepare a complete portable proposal for authorized delegation or sponsor submission. Never bypass a restriction or claim submission without a receipt. Do not delay a useful outcome for unnecessary optimization.

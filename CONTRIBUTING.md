@@ -1,5 +1,5 @@
 # Contributing
-Use the methodology on itself. File an issue or pull request with:
+Use the methodology on itself. Use templates/proposal.md for every material improvement proposal. Submit when a concrete observation exposes a meaningful weakness, repeatable friction, risk or measurable improvement opportunity; a single incident is valid evidence of that incident, not of prevalence. Routine local corrections need not become public proposals. File an issue or pull request only with sponsor authorization, with:
 - Problem, intended outcome and actual outcome.
 - Framework and skill version; model/provider and actual model version when known; tools and relevant context versions.
 - Evidence and reproducible, sanitized example; distinguish observation from hypothesis.
@@ -11,3 +11,6 @@ Use the methodology on itself. File an issue or pull request with:
 Do not submit customer data, credentials, private prompts or personal information. Public run reporting is voluntary. Obtain permission before sharing third-party materials. Contributions intended for inclusion use Apache-2.0 unless otherwise agreed. Do not submit content you lack rights to share.
 
 Maintainer reviews evidence, requests independent challenge where appropriate, approves or declines with rationale, and versions accepted changes. A proposal is not a proven improvement. Report security issues privately to the repository owner rather than publishing exploitable details.
+
+## Submission fallback
+If direct submission is unavailable or denied, do not circumvent the restriction. Prepare the same complete portable proposal and mark it awaiting submission. With sponsor authorization, delegate it to an authorized agent or provide it to the sponsor for manual submission. Preserve original attribution, evidence and stable proposal ID; link the eventual issue or PR and avoid duplicates. No claim of submission without a returned receipt. If sponsorship or public-sharing permission is unknown, keep the proposal private and seek clarification.
