@@ -8,3 +8,6 @@ As of 2026-12-07. v0.1.0 unless stated. Reports relayed by sponsor except ChatGP
 | Grok | reported success | memory write reported, unverified | unknown | not run |
 | Muse | partial per report | blocked after clone warning | unknown | not run |
 Use the test pack for the pinned candidate. Record evidence and receipts; never infer success from a model's confidence.
+
+## rc.1 follow-up
+Claude: exact text retrieved from Git objects; web-fetch summary rejected; negative persistence control passed; review card staged, sponsor save pending; positive persistence untested; direct GitHub submission unavailable. Evidence: sponsor-relayed Claude adoption record, commit 90f7970. Other hosts unchanged. rc.2 retest pending.

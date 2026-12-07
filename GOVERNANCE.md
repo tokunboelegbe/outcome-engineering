@@ -1,4 +1,4 @@
-# Governance (v0.1.1-rc.1 proposed)
+# Governance (v0.1.1-rc.2 proposed)
 Tokunbo Elegbe is founding maintainer and sole authorized approver initially. Humans and authorized AI agents may propose changes; agents must identify their role and sponsoring human or organization, and must obtain sponsor authorization before public submission; they cannot approve their own proposals or merge into the official standard without maintainer authorization.
 
 Decisions occur in public issues and pull requests, except confidential security or privacy matters. Proposals require purpose, evidence, alternatives, risk, evaluation and impact on paper, skill and tests. Require a recorded challenge by a reviewer who did not draft substantive changes; disclose exposure to prior findings and resolve material objections and record the decision and rationale. Initial approval is by the founding maintainer; do not describe one-person approval as community consensus.

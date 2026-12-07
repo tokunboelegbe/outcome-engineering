@@ -1,0 +1,21 @@
+{
+  "run_id": "example-001",
+  "framework_version": "0.1.1-rc.2",
+  "framework_commit": null,
+  "skill_version": "0.1.1-rc.2",
+  "delivery_path": null,
+  "persistence_status": null,
+  "risk_level": null,
+  "risk_floor_source": null,
+  "actor_type": "agent",
+  "actual_model": null,
+  "intended_outcome": "Example only",
+  "actual_outcome": null,
+  "verification": {
+    "method": null,
+    "independence": null,
+    "evidence": [],
+    "status": "not_run",
+    "limitations": []
+  }
+}

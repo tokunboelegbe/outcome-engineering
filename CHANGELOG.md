@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.2 — proposed, not released
+Add body revision and canonical body reference for host-transformed skills, safe exact retrieval alternatives, Claude review-card route, inspection limits, and core record template. Based on Claude's rc.1 adoption test; positive installation and persistence checks remain outstanding.
+
 ## 0.1.1-rc.1 — proposed, not released
 Clarify adoption vs installation, pin revisions and record delivery/persistence, define proportional risk tiers, distinguish metadata provenance, and add authorized contribution fallback and portable proposal template. Add evaluation scenarios. Based on reported Claude adoption feedback and repository inspection; independent comparative tests not yet run.
 
