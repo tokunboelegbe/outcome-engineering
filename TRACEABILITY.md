@@ -1,4 +1,4 @@
-# Traceability v0.1.1-rc.2 (proposed)
+# Traceability v0.1.1-rc.3 (proposed)
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |

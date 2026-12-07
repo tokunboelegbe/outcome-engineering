@@ -9,3 +9,6 @@ Capture ideas without committing to build. Revisit when evidence changes.
 | Automated cross-model harness | manual testing cost | repeat volume justifies automation | deferred |
 | Automated release checks | actual version/table defects | basic checks first, automate recurring defects | prioritized |
 | Update discovery | Grok reports rereading on upgrades | repeated version drift or missed upgrades | deferred |
+| Dedicated organizational world model | Block practitioner proposal | repeated knowledge or coordination failures not solved by existing systems | deferred |
+| Alternative organizational structures | Block practitioner proposal | measured overhead and accountable safe pilot | deferred |
+| Capability composition tooling | design hypothesis | repeated inability to reuse capabilities safely | deferred |

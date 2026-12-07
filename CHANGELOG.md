@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.3 — proposed, not released
+Organizational understanding, composable capabilities and unmet-outcome diagnosis. Credit Block's practitioner account; add four scenario specifications. Independent validation outstanding.
+
 ## 0.1.1-rc.2 — proposed, not released
 Add body revision and canonical body reference for host-transformed skills, safe exact retrieval alternatives, Claude review-card route, inspection limits, and core record template. Based on Claude's rc.1 adoption test; positive installation and persistence checks remain outstanding.
 

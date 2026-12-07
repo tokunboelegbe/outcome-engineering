@@ -1,4 +1,4 @@
-# Installation — 0.1.1-rc.2 (candidate)
+# Installation — 0.1.1-rc.3 (candidate)
 No GitHub account, checkout, dependencies, executable scripts or connector is normally needed to read the standalone skill. Some web-fetch tools return summaries instead of exact text; these do not qualify. Authorized alternatives: GitHub's file view, raw text, an authorized repository connector, a sponsor-provided exact copy, or fetching the pinned Git objects without checkout or executing repository code. Respect any host restriction on Git; never retry a blocked route to circumvent controls. Open the candidate commit's SKILL.md as plain text through GitHub or its raw file URL, inspect it, and copy the full text. Pin the commit and record the source. Do not use a blocked clone or circumvent host security. A connector is only needed for actions such as direct issue submission, not reading public text.
 
 | Environment | Supported route | Verification / limits |

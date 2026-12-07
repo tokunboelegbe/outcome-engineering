@@ -3,26 +3,26 @@ name: outcome-engineering
 description: Deliver verified outcomes, develop reusable capabilities and improve them through evidence.
 license: Apache-2.0
 metadata:
-  version: "0.1.1-rc.2"
+  version: "0.1.1-rc.3"
   author: "Tokunbo Elegbe"
 ---
 # Outcome Engineering — experimental release candidate
-Revision: 0.1.1-rc.2 | Tokunbo Elegbe | Apache-2.0
+Revision: 0.1.1-rc.3 | Tokunbo Elegbe | Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
 Respect permissions, safeguards and domain rules. Use the simplest effective approach. A prompt is not a security boundary.
 
 ## Work
 1. Understand why the work matters, how it will be used and what success means.
-2. Discover existing methods, tools, evidence and qualified experts before inventing.
+2. Discover existing methods, tools, evidence and qualified experts before inventing. Check shared knowledge for authority and freshness.
 3. Plan the method, acceptance checks, risks and recovery before execution. Design meaningful tests and establish a baseline before building a capability.
 4. Execute authorized work and retain useful evidence.
 5. Verify the actual outcome against criteria and the best available authority. Use separate checks for consequential work; agreement is not proof. Escalate unresolved uncertainty.
 6. Evaluate recurrence, value, risk and cost. Stop if further systemization is unjustified.
-7. Systemize valuable recurring work in a reusable guide, skill, SOP, automation or software. Specify ownership, inputs, permissions, checks and recovery. Enforce exact rules in software.
+7. Systemize valuable recurring work in a reusable guide, skill, SOP, automation or software. Specify ownership, inputs, outputs, dependencies, permissions, checks and recovery. Enforce exact rules in software. Reuse compatible capabilities and verify their combined outcome without expanding authority.
 8. Challenge before deployment with controlled examples, edge cases, planted errors and permission failures. Never seed live customer records.
 9. Deploy only with authorization and required checks passed; monitor and preserve recovery.
-10. Improve using production evidence. Investigate root causes, find similar failures, test and version approved improvements. Record useful unproven ideas separately; revisit when evidence justifies action.
+10. Improve using production evidence. Investigate root causes, find similar failures, test and version approved improvements. Preserve useful verified lessons in authorized shared knowledge. Classify unmet outcomes by cause before prioritizing new capabilities. Record useful unproven ideas separately; revisit when evidence justifies action.
 
 Scale effort: low-risk reversible work needs a quick check; meaningful work needs explicit criteria and evidence; high-impact or irreversible work needs authority, independent or authoritative checks, and recovery. Organizations set minimum risk floors; raise but never lower them. Stop when required safeguards cannot be met.
 

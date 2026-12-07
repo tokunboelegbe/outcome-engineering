@@ -17,6 +17,8 @@ Outcome Engineering integrates existing ideas; it does not claim to invent them.
 - Pete Koomen and YC team, internal AI practices discussion: https://www.youtube.com/watch?v=B246K_G7mHU
 - Garry Tan, Every Company Should Have a Brain: https://ai.engineer/talks/eBUyTS7SzV4-every-company-should-have-brain
 
+- Jack Dorsey and Roelof Botha, From Hierarchy to Intelligence (Block): https://block.xyz/inside/from-hierarchy-to-intelligence — practitioner proposal for organizational and customer models, composable capabilities and demand-driven development. Early-stage transition, not controlled evidence or endorsement.
+
 ## Standards and governance
 - NIST AI Risk Management Framework: https://www.nist.gov/itl/ai-risk-management-framework
 - Agent Skills: https://agentskills.io/

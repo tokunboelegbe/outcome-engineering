@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1-rc.2 (proposed) | December 2026 | Experimental
+Version 0.1.1-rc.3 (proposed) | December 2026 | Experimental
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
@@ -40,6 +40,15 @@ Stages may repeat or overlap. Everyday work may stop after verification and a br
 Give authorized humans and agents access to relevant objectives, knowledge, tools, state, procedures and feedback. Maintain organizational memory with ownership, source, freshness, version and approval status; avoid indiscriminate access. Use deterministic code for exact rules, permissions, validation and irreversible action gates; use intelligence for interpretation and judgment. An agent may propose improvements but cannot unilaterally change policy or expand its own permissions.
 
 A capability specifies purpose, outcome, inputs, authority, executor competence, method, tools, constraints, acceptance checks, recovery, ownership, metrics and learning. See the template. Certify a capability in its specific operating conditions rather than assuming a model is reliable everywhere.
+
+## Organizational understanding and composable capabilities
+Maintain a permission-controlled, evidence-backed understanding of customers, objectives, operations and capabilities. Preserve useful verified outcomes and lessons with sources, freshness, uncertainty and ownership. Distinguish observations from predictions; challenge stale or conflicting information against appropriate authority. Avoid indiscriminate collection or treating inferred knowledge as authoritative.
+
+Where useful, design capabilities with explicit inputs, outputs, dependencies, versions, permissions and failure behavior. Reuse compatible capabilities; verify the combined outcome, not merely individual results. Preserve a named accountable owner, action-level authority and recovery paths. Composition never expands permissions.
+
+When an intended outcome cannot be achieved, distinguish missing knowledge, authority, competency, unreliable execution, missing capability and other causes. Prioritize corrections or additions by actual demand, impact, risk, recurrence and cost.
+
+These are experimental extensions informed by Dorsey and Botha's account of Block. They do not require a central world-model platform, automated profiling or eliminating management roles.
 
 ## Outcome assurance
 Select the strongest available source of truth for the claim: authoritative records, actual test results, direct observation, intended beneficiaries or qualified experts. For regulation research, governing texts and the responsible officials are complementary sources; distinguish informal guidance from binding authority. A source quote must support the claim, not merely exist. Prove absence where feasible; otherwise label uncertainty. Independent checks should not see each other's initial conclusions where practical; diversity of providers alone cannot guarantee independence. Agreement is a signal, not proof. Resolve disagreements using evidence and authorized escalation. Use stricter checks for high-consequence actions. Measure the contribution of human oversight instead of assuming it adds value; preserve accountability and required review.

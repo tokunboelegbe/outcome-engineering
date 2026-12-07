@@ -26,3 +26,6 @@ Checked in drafting session (ChatGPT, GPT-6.2 family, exact runtime unknown); no
 Body revision equals VERSION and metadata; canonical body equals normalized source; stripped-frontmatter fixture matches; substantive modification fails; full record fields match spec; core keys are a subset; exact retrieval alternatives do not permit code execution or bypass; Claude route and inspection limits explicit. Independent Claude positive install, second host body verification, and behavioral retests outstanding.
 
 Structural self-checks: version, body, altered, canonical, spec, core, safe, review passed in drafting session. Synthetic frontmatter fixture, not a host install. Canonical body is published as text instead of a separately generated hash; consumers may compute SHA-256 from it.
+
+## rc.3 proposal
+Retain 18 earlier scenarios and add four organizational scenarios. Keep rc.2 a distinct pinned target. See organizational-intelligence-review.md; new behavioral tests outstanding.
