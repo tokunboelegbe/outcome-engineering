@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1 (proposed) | December 2026 | Experimental
+Version 0.1.1-rc.1 (proposed) | December 2026 | Experimental
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
@@ -58,3 +58,6 @@ Compare against existing practice on matched tasks, with independent ground trut
 
 ## Governance
 This methodology is experimental and open to evidence-based revision. The founding maintainer approves official changes; human and AI contributors may propose them. Changes to the paper, skill and tests should remain aligned and versioned. Governance should evolve toward transparent consensus and succession. See GOVERNANCE.md.
+
+## Quality by design and evidence-led prioritization
+Define acceptance criteria, baseline and tests during planning, before building. Record test conditions and failures. Preserve potential improvements in an existing backlog; distinguish hypotheses from observations, prioritize according to evidence, expected value, cost and risk, and revisit when new evidence arrives. Avoid building speculative infrastructure. Organization-defined action risk floors cannot be lowered by an executor.

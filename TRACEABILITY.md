@@ -1,4 +1,4 @@
-# Traceability v0.1.1 (proposed)
+# Traceability v0.1.1-rc.1 (proposed)
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |
@@ -23,3 +23,6 @@ Capture sufficient provenance to reproduce or diagnose consequential outcomes, p
 Use null for unknown values. Do not substitute a public model family label for an unexposed runtime identifier. If a value is inferred, label it and do not represent it as measured. Record only relevant non-sensitive metadata. A verified skill blob identifier is not proof of persistent installation. Distinguish requested vs actual model, proposed vs applied change, self-check vs independent validation and failure vs missing observation. Record decision summaries, not private chain of thought. Apply access controls, retention limits, redaction and deletion policies. Public reporting is opt-in, minimized and sanitized. No phone-home or automatic upload is required or implemented.
 
 See templates/run.json for an example record. Use stable identifiers and version references to link approved changes to subsequent outcome measurements.
+
+## Minimal core
+For consequential work retain run identity, exact revision, delivery/persistence, risk and who set it, actor/model when known, intended outcome, actual outcome, verification, evidence and limitations. Other fields are optional unless required by the organization or evaluation. Unknown is null. Avoid redundant records.

@@ -2,8 +2,8 @@
   "run_id": "example-001",
   "parent_run_id": null,
   "timestamp": null,
-  "framework_version": "0.1.1",
-  "skill_version": "0.1.1",
+  "framework_version": "0.1.1-rc.1",
+  "skill_version": "0.1.1-rc.1",
   "capability_version": null,
   "actor_type": "agent",
   "actor_id": "example",
@@ -49,5 +49,6 @@
   "submission_authorized": null,
   "risk_level": null,
   "risk_rationale": null,
-  "metadata_provenance": {}
+  "metadata_provenance": {},
+  "risk_floor_source": null
 }

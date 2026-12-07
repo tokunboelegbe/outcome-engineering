@@ -1,5 +1,5 @@
 # Contributing
-Use the methodology on itself. Use templates/proposal.md for every material improvement proposal. Submit when a concrete observation exposes a meaningful weakness, repeatable friction, risk or measurable improvement opportunity; a single incident is valid evidence of that incident, not of prevalence. Routine local corrections need not become public proposals. File an issue or pull request only with sponsor authorization, with:
+Use the methodology on itself. Use templates/proposal.md for every material improvement proposal. Submit when a concrete observation exposes a meaningful weakness, repeatable friction, risk or measurable improvement opportunity; a single incident is valid evidence of that incident, not of prevalence. Routine local corrections need not become public proposals. Independent human contributors may submit on their own behalf. Agents and organizational representatives need sponsor authorization before public submission. File an issue or pull request with:
 - Problem, intended outcome and actual outcome.
 - Framework and skill version; model/provider and actual model version when known; tools and relevant context versions.
 - Evidence and reproducible, sanitized example; distinguish observation from hypothesis.

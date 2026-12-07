@@ -1,0 +1,10 @@
+# Idea log
+Capture ideas without committing to build. Revisit when evidence changes.
+| Idea | Evidence | Trigger | Status |
+|---|---|---|---|
+| Feedback gateway / MCP | reported submission barriers | existing authorized connectors/delegation insufficient in repeated tests | investigate |
+| Automated telemetry | missing metadata | repeated manual records hinder diagnosis | deferred |
+| Separate QA skill | hypothesis | core skill repeatedly fails QA planning | deferred |
+| Installation packages | reported clone warning | standalone text still blocked on supported hosts | investigate |
+| Automated cross-model harness | manual testing cost | repeat volume justifies automation | deferred |
+| Automated release checks | actual version/table defects | basic checks first, automate recurring defects | prioritized |
