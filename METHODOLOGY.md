@@ -1,0 +1,60 @@
+# Outcome Engineering: An Open Methodology for Building AI-Native Organizations
+Tokunbo Elegbe — founding author and maintainer
+Version 0.1.0 | December 2026 | Experimental
+
+## Abstract
+AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
+
+## Problem and scope
+A completed task can fail its purpose. Agents and people may lack context, reinvent procedures, accept plausible answers, repeat errors or lose useful knowledge in private conversations. Software should be an execution environment for both humans and agents, not merely a user interface. The framework applies to individual work, capability design and production operations; depth scales with risk, recurrence, uncertainty and cost. It does not replace domain law, professional standards or existing effective procedures.
+
+## Ten principles
+1. Purpose before work: understand the beneficiary, intended use and acceptance criteria.
+2. Discovery before invention: seek existing procedures, tools and the best available authority.
+3. Planning before execution: choose methods, resources, evidence and failure handling.
+4. Evidence before acceptance: verify outcomes rather than activity, confidence or agreement.
+5. Capability over repetition: retain proven methods when reuse is worthwhile.
+6. Governance before autonomy: enforce permissions and deterministic rules in software; allow judgment within boundaries.
+7. Testing before production: challenge both executors and reviewers.
+8. Traceability before diagnosis: identify the versions, evidence and actions that produced results.
+9. Learning beyond correction: address root causes and validate improvements.
+10. Simplicity before complexity: stop when further effort has insufficient value.
+
+## Lifecycle
+| Stage | Action and exit condition |
+|---|---|
+| Understand | Identify why the work exists, intended use, beneficiary, outcome and constraints. Resolve consequential uncertainty. |
+| Discover | Locate approved methods, existing capabilities, sources and qualified experts. Establish authority and evidence limitations. |
+| Plan | Specify approach, acceptance criteria, risks, permission boundaries, verification, resources and recovery. Scale detail to risk. |
+| Execute | Perform authorized work, manually when useful for discovery. Capture material decisions and results. |
+| Verify | Check against acceptance criteria and authoritative evidence. For consequential work, use independent execution or checks as appropriate. Escalate unresolved discrepancies; label unverified results. |
+| Evaluate | Assess recurrence, value, risk, variability, maintenance cost and alternatives. Decide whether to reuse, improve, systemize or stop. |
+| Systemize | Encode proven knowledge in the simplest suitable guide, SOP, skill, automation or software. Define stable rules, variable inputs and ownership. |
+| Challenge | Test in isolated environments with synthetic or authorized data, edge cases, known errors, correlated failures and permission violations. Record results and unresolved risks. |
+| Deploy | Obtain authorization, set release gates, monitor and establish rollback or recovery. Start with limited exposure where warranted. |
+| Improve | Compare production outcomes with targets and baseline; investigate causes, test changes, approve and version improvements; monitor recurrence. |
+
+Stages may repeat or overlap. Everyday work may stop after verification and a brief recurrence decision. High-risk one-off work can still warrant rigorous testing. Existing capabilities should be reused rather than rebuilt. A first successful execution is a starting point, not proof of universal reliability.
+
+## Shared execution environment
+Give authorized humans and agents access to relevant objectives, knowledge, tools, state, procedures and feedback. Maintain organizational memory with ownership, source, freshness, version and approval status; avoid indiscriminate access. Use deterministic code for exact rules, permissions, validation and irreversible action gates; use intelligence for interpretation and judgment. An agent may propose improvements but cannot unilaterally change policy or expand its own permissions.
+
+A capability specifies purpose, outcome, inputs, authority, executor competence, method, tools, constraints, acceptance checks, recovery, ownership, metrics and learning. See the template. Certify a capability in its specific operating conditions rather than assuming a model is reliable everywhere.
+
+## Outcome assurance
+Select the strongest available source of truth for the claim: authoritative records, actual test results, direct observation, intended beneficiaries or qualified experts. For regulation research, governing texts and the responsible officials are complementary sources; distinguish informal guidance from binding authority. A source quote must support the claim, not merely exist. Prove absence where feasible; otherwise label uncertainty. Independent checks should not see each other's initial conclusions where practical; diversity of providers alone cannot guarantee independence. Agreement is a signal, not proof. Resolve disagreements using evidence and authorized escalation. Use stricter checks for high-consequence actions. Measure the contribution of human oversight instead of assuming it adds value; preserve accountability and required review.
+
+## Continuous assurance and learning
+Use release gates, post-release monitoring, meaningful-change revalidation, source freshness checks and reversible execution where feasible. Deliberately seeded test errors must be controlled, labeled in the test system and excluded from customer-facing data. Evaluate the checkers as well as the executors. When a mistake is found, investigate similar cases, underlying assumptions, instructions, data, model, tools and workflow. A proposed fix is not learning completed: implement with approval, test against a baseline, record the version and monitor production effects. Maintain a queue with owners and closure criteria.
+
+## Traceability and economics
+Record consequential executions using the traceability specification. Capture actual model identifiers where exposed, instructions, tool and data versions, outcomes, evidence, checks, cost and interventions. Unknown is not a guess. Preserve decision summaries and evidence, not private reasoning or indiscriminate surveillance. Measure quality, time and full cost per correct outcome, recurring failures, escaped errors and human effort. Use opt-in sanitized reporting only.
+
+## Intellectual foundations
+Toyota's production system informs built-in quality and continuous improvement; Argyris informs double-loop learning; independent software reliability and automation-bias research inform verification. Anthropic and OpenAI provide practical agent patterns and evaluation guidance. YC practitioners describe shared organizational knowledge, reusable skills and feedback loops. NIST informs risk management; Agent Skills and OpenTelemetry offer existing interoperability foundations. See REFERENCES.md for attribution. Practitioner reports are not controlled evidence; empirical findings do not establish this combined methodology.
+
+## Evaluation and limitations
+Compare against existing practice on matched tasks, with independent ground truth, repeated runs, version records, cost and error severity. Report failures as well as successes. Correlated errors, inaccessible authority, ambiguous goals, maintenance burdens and changing conditions limit reliability. Aim for correctness without promising perfection. See evaluations/README.md. No independent comparative evaluation has yet been completed for this release.
+
+## Governance
+This methodology is experimental and open to evidence-based revision. The founding maintainer approves official changes; human and AI contributors may propose them. Changes to the paper, skill and tests should remain aligned and versioned. Governance should evolve toward transparent consensus and succession. See GOVERNANCE.md.

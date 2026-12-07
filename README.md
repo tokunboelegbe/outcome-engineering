@@ -1,2 +1,21 @@
-# outcome-engineering
+# Outcome Engineering
+
 An open methodology for building continuously improving AI-native organizations.
+
+**v0.1.0 — experimental | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+
+Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
+
+**Understand why. Plan the work. Prove the outcome. Make success repeatable.**
+
+## Start here
+1. Read the [methodology](METHODOLOGY.md).
+2. Copy or install the [portable skill](skills/outcome-engineering/SKILL.md) in a compatible agent. In ordinary chat, paste its instructions as context.
+3. Use the [capability template](templates/capability.md) for valuable recurring work.
+4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md).
+5. Record consequential runs using [traceability](TRACEABILITY.md), and propose improvements through [contributions](CONTRIBUTING.md).
+
+The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. This release is a hypothesis to test, not a certified standard. No automated telemetry is included.
+
+[References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+
