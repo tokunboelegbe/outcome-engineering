@@ -1,8 +1,8 @@
 {
   "run_id": "example-001",
-  "framework_version": "0.1.1-rc.4",
+  "framework_version": "0.1.1-rc.5",
   "framework_commit": null,
-  "skill_version": "0.1.1-rc.4",
+  "skill_version": "0.1.1-rc.5",
   "delivery_path": null,
   "persistence_status": null,
   "risk_level": null,

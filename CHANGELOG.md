@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.5 — experimental testing candidate
+Restore portable safeguards from v0.1.0, clarify authority over gates, add organizational test inputs and record the limited non-drafter challenge. Maintainer authorized early public testing; efficacy and external installation remain unverified.
+
 ## 0.1.1-rc.4 — proposed, not released
 Clarify organization-wide adoption, executor neutrality, connected execution, evidence-based intervention, relevant data and beneficiary judgment. Add eight controlled scenario specifications and preservation checks; no new mandatory lifecycle or telemetry fields. Independent validation outstanding.
 

@@ -1,4 +1,4 @@
-# Candidate acceptance criteria
+# Candidate acceptance criteria — historical rc.1 checklist
 
 - All version-bearing files mark the candidate rc.1, not a released version
 - Skill standalone, no executable dependencies, complete fallback proposal
@@ -32,3 +32,6 @@ Retain 18 earlier scenarios and add four organizational scenarios. Keep rc.2 a d
 
 ## rc.4 preservation gate
 Retain ten principles/stages, previous 22 cases, adoption/provenance, risk floors, independent verification, permissions, contribution authority and recovery. Add executor-neutral and organization-wide scenarios without weakening gates. See executor-neutral-review.md for structural evidence and behavioral test instructions. Earlier candidate records remain historical, not current test results.
+
+## rc.5 experimental testing publication
+Restore original portable safeguards, correct adoption wording, retain previous test inputs and add organizational cases. See rc5-review.md. Maintainer explicitly authorizes merging the testing candidate before full external validation; no claim of demonstrated efficacy or production certification. Later official stable release requires the normal gates. Current changes are an experimental candidate, not a final release tag.

@@ -2,7 +2,7 @@
 
 An open methodology for building continuously improving AI-native organizations.
 
-**v0.1.1-rc.4 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+**v0.1.1-rc.5 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
 
 Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
 

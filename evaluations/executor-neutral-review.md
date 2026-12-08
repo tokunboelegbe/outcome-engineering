@@ -1,5 +1,5 @@
 # Executor-neutral organizational design — candidate rc.4
-Base: 47116b28068fd262ab479445e332928a4a8c991d. Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT, exact snapshot and cost unknown. User-reported Lodge Compliance experience motivates a hypothesis, not a general conclusion; private evidence is not reproduced here.
+Base: 47116b28068fd262ab479445e332928a4a8c991d. Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT, exact snapshot and cost unknown. User-reported operational experience motivates a hypothesis, not a general conclusion; private evidence is not reproduced here.
 
 Acceptance criteria: preserve prior methodology and skill verbatim apart from revision and additive passages; retain ten stages and all prior cases; same criteria for human, agent and software dependencies; retain authority and required approvals; canonical body match; no new required metadata; clear organization-wide adoption and data relevance.
 
