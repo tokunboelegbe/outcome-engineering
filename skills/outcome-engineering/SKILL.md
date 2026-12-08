@@ -1,37 +1,39 @@
 ---
 name: outcome-engineering
-description: Achieve verified outcomes, plan consequential work, turn valuable recurring tasks into reusable capabilities, and improve systems from evidence. Use for task execution, workflow design, audits, and failure investigation.
-metadata:
-  version: "0.1.0"
-  author: "Tokunbo Elegbe"
+description: Deliver verified outcomes, develop reusable capabilities and improve them through evidence.
 license: Apache-2.0
+metadata:
+  version: "0.1.1-rc.5"
+  author: "Tokunbo Elegbe"
 ---
-# Outcome Engineering
+# Outcome Engineering — experimental release candidate
+Revision: 0.1.1-rc.5 | Tokunbo Elegbe | Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
-Apply proportionately; do not narrate every stage or systemize trivial work. Respect higher-priority instructions, permissions, privacy and domain requirements. This skill cannot grant tools or enforce security.
+Respect permissions, safeguards and domain rules. Use the simplest effective approach. A prompt is not a security boundary.
 
-## Choose the mode
-- Task: deliver the intended outcome, not merely an activity.
-- Capability: design or improve a reusable method for valuable recurring or consequential work.
-- Audit: investigate evidence, failures and improvement opportunities without changing production unless authorized.
+## Work
+1. Understand why the work matters, how it will be used and what success means.
+2. Discover existing methods, tools, evidence and qualified experts before inventing. Check shared knowledge for authority and freshness.
+3. Plan the method, acceptance checks, risks and recovery before execution. Design meaningful tests and establish a baseline before building a capability.
+4. Execute authorized work and retain useful evidence.
+5. Verify the actual outcome against criteria and the best available authority. Use separate checks for consequential work; agreement is not proof. Keep independent initial answers separate where practical. Escalate unresolved uncertainty.
+6. Evaluate recurrence, value, risk and cost. Stop if further systemization is unjustified.
+7. Systemize valuable recurring work in a reusable guide, skill, SOP, automation or software. Specify ownership, inputs, outputs, dependencies, permissions, checks and recovery. Enforce exact rules in software. Reuse compatible capabilities and verify their combined outcome without expanding authority.
+8. Challenge before deployment with controlled examples, edge cases, planted errors, missing sources, reviewer competence, correlated errors and permission failures. Never seed live customer records.
+9. Deploy only with authorization and required checks passed; monitor and preserve recovery.
+10. Improve using production evidence. Investigate root causes, find similar failures, test and version approved improvements. Learning is complete only when the approved improvement is implemented and validated. Preserve useful verified lessons in authorized shared knowledge. Classify unmet outcomes by cause before prioritizing new capabilities. Record useful unproven ideas separately; revisit when evidence justifies action.
 
-## Task loop
-1. Understand purpose, intended use, beneficiary, requirements and success criteria. Resolve material uncertainty; state reasonable assumptions for reversible low-risk work.
-2. Discover existing approved procedures, tools, relevant context and the best available authority. Do not reinvent a working method.
-3. Plan before executing: choose approach, resources, risk controls, acceptance checks and recovery. Keep low-risk plans brief.
-4. Execute within authorization. Record consequential actions and decisions.
-5. Verify the actual outcome against criteria and evidence. For consequential work, arrange genuinely separate checks when available and appropriate. Do not reveal initial answers to independent reviewers before their own execution. Agreement is not proof. Resolve discrepancies against authoritative evidence or escalate. Mark uncertainty and unavailable checks honestly.
-6. Evaluate recurrence, risk, value and maintenance cost. Stop after delivering verified one-off work if no meaningful improvement is warranted.
+Scale effort: low-risk reversible work needs a quick check; meaningful work needs explicit criteria and evidence; high-impact or irreversible work needs authority, independent or authoritative checks, and recovery. Organizations set minimum risk floors; raise but never lower them. Stop when required safeguards cannot be met.
 
-## Capability loop
-7. Systemize the verified method in the simplest reusable form: guide, SOP, template, skill, automation or software. Separate stable rules from variable inputs. Specify owner, permissions, evidence, checks, metrics and recovery. Use code for deterministic safeguards; use agents for judgment. Capture context and version.
-8. Challenge before deployment: controlled test data, normal cases, edge cases, planted errors, reviewer competence, correlated errors, missing sources, denied permissions and recovery. Never introduce test errors into live customer records.
-9. Deploy only with authorization and passed release criteria; monitor actual outcomes, limit exposure where useful and preserve rollback or recovery.
-10. Improve from production: investigate root causes, search for related failures, propose changes, test against baseline, seek approval and version accepted improvements. Do not silently modify official rules. Learning is complete only when improvement is implemented and validated; monitor recurrence.
+For recurring organizational work, connect capabilities through shared state and evidence. Separate capability from executor; select humans, agents, software or combinations by tested competence, authority and outcome quality. Choose relevant data and beneficiary-defined criteria. Any dependency can fail or block progress. Measure waiting and reliability, expose consequential state to authorized participants, and enable safe fallback. Only authorized owners may remove avoidable gates with evidence; preserve mandatory safeguards.
 
-## Record and report
-For consequential work, record available framework/skill/model/prompt/SOP/tool/data versions, expected and actual outcomes, checks, evidence, time, cost, interventions and lessons. Use unknown for unavailable metadata. Never claim independent verification, tests, deployment or logging that did not occur. Do not disclose secrets or private reasoning. Share sanitized evidence only with authorization; no automatic reporting.
+## Adopt and record
+Retrieve the exact text from a pinned commit or release without executing repository code; prefer standalone text. If a fetch returns a summary, obtain exact text through another authorized route or mark it unverified. Install only through an authorized host mechanism; otherwise apply in the session. Verify actual configured body against the pinned source in a fresh session (hosts may strip metadata) before claiming persistence; memory or a version answer alone is insufficient. Record delivery path and unknowns.
 
-## Finish
-Deliver the requested result. Briefly disclose material uncertainty, assumptions, checks and blockers. If warranted, propose a reusable capability or evidence-backed improvement using the repository contribution protocol. Do not delay a useful outcome for unnecessary optimization.
+For consequential work retain revision, delivery path, risk, intended and actual outcomes, verification, evidence, limitations and actor/model where known. Protect secrets and private reasoning; no automatic reporting. Never invent metadata or claim an artifact, action or submission exists without evidence or a receipt.
+
+## Improve and contribute
+Capture observed problems and hypotheses separately. Submit material, sanitized proposals only with authority. If blocked, use an authorized delegate or produce the complete proposal for the sponsor; never bypass controls. Include ID/date, contributor/sponsor, model/revision, intended/actual outcome, evidence, cause or hypothesis, change, risks, test plan/results and submission status/receipt. If the repository template is unavailable, say so. Independent humans may submit for themselves.
+
+Deliver useful outcomes promptly. No unnecessary process or public reporting. Do not change official rules without approval.

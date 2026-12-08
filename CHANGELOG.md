@@ -1,3 +1,23 @@
 # Changelog
+## 0.1.1-rc.5 — experimental testing candidate
+Restore portable safeguards from v0.1.0, clarify authority over gates, add organizational test inputs and record the limited non-drafter challenge. Maintainer authorized early public testing; efficacy and external installation remain unverified.
+
+## 0.1.1-rc.4 — proposed, not released
+Clarify organization-wide adoption, executor neutrality, connected execution, evidence-based intervention, relevant data and beneficiary judgment. Add eight controlled scenario specifications and preservation checks; no new mandatory lifecycle or telemetry fields. Independent validation outstanding.
+
+## 0.1.1-rc.3 — proposed, not released
+Organizational understanding, composable capabilities and unmet-outcome diagnosis. Credit Block's practitioner account; add four scenario specifications. Independent validation outstanding.
+
+## 0.1.1-rc.2 — proposed, not released
+Add body revision and canonical body reference for host-transformed skills, safe exact retrieval alternatives, Claude review-card route, inspection limits, and core record template. Based on Claude's rc.1 adoption test; positive installation and persistence checks remain outstanding.
+
+## 0.1.1-rc.1 — proposed, not released
+Clarify adoption vs installation, pin revisions and record delivery/persistence, define proportional risk tiers, distinguish metadata provenance, and add authorized contribution fallback and portable proposal template. Add evaluation scenarios. Based on reported Claude adoption feedback and repository inspection; independent comparative tests not yet run.
+
 ## 0.1.0 — 2026-12-07
 Initial experimental publication: founding methodology, portable skill, governance, contribution protocol, traceability, capability and run templates, evaluation protocol and references. Founding maintainer approved public name and Apache-2.0 licensing. Private company audit excluded. Independent comparative evaluation, full bibliography audit, branch protection and formal GitHub tag/release are not yet verified. No claim of validated effectiveness.
+
+### 0.1.0 post-publication verification (2026-12-07)
+The maintainer and ChatGPT checked (not blinded) the active Protect main ruleset (28923080) and the v0.1.0 experimental prerelease; tag points to 686103708bb79199e0d67a2b8778cb2b62807661. Evidence: [ruleset](https://github.com/tokunboelegbe/outcome-engineering/rules/28923080), [prerelease](https://github.com/tokunboelegbe/outcome-engineering/releases/tag/v0.1.0). The preceding entry describes the state at initial publication. Independent evaluations and full bibliography review remain outstanding.
+
+Candidate fixes: standalone text distribution, platform guide, compact skill, actual persistence verification, risk floors, proposal fallback, core metadata, corrected table and review records. Platform retesting and comparative outcomes remain outstanding.
