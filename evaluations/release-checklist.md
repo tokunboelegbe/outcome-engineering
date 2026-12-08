@@ -29,3 +29,6 @@ Structural self-checks: version, body, altered, canonical, spec, core, safe, rev
 
 ## rc.3 proposal
 Retain 18 earlier scenarios and add four organizational scenarios. Keep rc.2 a distinct pinned target. See organizational-intelligence-review.md; new behavioral tests outstanding.
+
+## rc.4 preservation gate
+Retain ten principles/stages, previous 22 cases, adoption/provenance, risk floors, independent verification, permissions, contribution authority and recovery. Add executor-neutral and organization-wide scenarios without weakening gates. See executor-neutral-review.md for structural evidence and behavioral test instructions. Earlier candidate records remain historical, not current test results.

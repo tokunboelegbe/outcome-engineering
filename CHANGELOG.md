@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.4 — proposed, not released
+Clarify organization-wide adoption, executor neutrality, connected execution, evidence-based intervention, relevant data and beneficiary judgment. Add eight controlled scenario specifications and preservation checks; no new mandatory lifecycle or telemetry fields. Independent validation outstanding.
+
 ## 0.1.1-rc.3 — proposed, not released
 Organizational understanding, composable capabilities and unmet-outcome diagnosis. Credit Block's practitioner account; add four scenario specifications. Independent validation outstanding.
 

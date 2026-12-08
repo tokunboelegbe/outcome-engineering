@@ -1,4 +1,4 @@
-# Adoption guide (v0.1.1-rc.3 proposed)
+# Adoption guide (v0.1.1-rc.4 proposed)
 Adopt = agree to follow the methodology; install = make the full skill available in future sessions via a platform-supported mechanism; apply = use it for work; upgrade = deliberately adopt a new pinned revision. Installation is optional, and session adoption is not evidence of persistence.
 
 ## Steps
