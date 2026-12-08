@@ -1,4 +1,13 @@
 # Changelog
+## 0.1.1-rc.5 — experimental testing candidate
+Restore portable safeguards from v0.1.0, clarify authority over gates, add organizational test inputs and record the limited non-drafter challenge. Maintainer authorized early public testing; efficacy and external installation remain unverified.
+
+## 0.1.1-rc.4 — proposed, not released
+Clarify organization-wide adoption, executor neutrality, connected execution, evidence-based intervention, relevant data and beneficiary judgment. Add eight controlled scenario specifications and preservation checks; no new mandatory lifecycle or telemetry fields. Independent validation outstanding.
+
+## 0.1.1-rc.3 — proposed, not released
+Organizational understanding, composable capabilities and unmet-outcome diagnosis. Credit Block's practitioner account; add four scenario specifications. Independent validation outstanding.
+
 ## 0.1.1-rc.2 — proposed, not released
 Add body revision and canonical body reference for host-transformed skills, safe exact retrieval alternatives, Claude review-card route, inspection limits, and core record template. Based on Claude's rc.1 adoption test; positive installation and persistence checks remain outstanding.
 

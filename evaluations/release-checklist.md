@@ -1,4 +1,4 @@
-# Candidate acceptance criteria
+# Candidate acceptance criteria — historical rc.1 checklist
 
 - All version-bearing files mark the candidate rc.1, not a released version
 - Skill standalone, no executable dependencies, complete fallback proposal
@@ -26,3 +26,12 @@ Checked in drafting session (ChatGPT, GPT-6.2 family, exact runtime unknown); no
 Body revision equals VERSION and metadata; canonical body equals normalized source; stripped-frontmatter fixture matches; substantive modification fails; full record fields match spec; core keys are a subset; exact retrieval alternatives do not permit code execution or bypass; Claude route and inspection limits explicit. Independent Claude positive install, second host body verification, and behavioral retests outstanding.
 
 Structural self-checks: version, body, altered, canonical, spec, core, safe, review passed in drafting session. Synthetic frontmatter fixture, not a host install. Canonical body is published as text instead of a separately generated hash; consumers may compute SHA-256 from it.
+
+## rc.3 proposal
+Retain 18 earlier scenarios and add four organizational scenarios. Keep rc.2 a distinct pinned target. See organizational-intelligence-review.md; new behavioral tests outstanding.
+
+## rc.4 preservation gate
+Retain ten principles/stages, previous 22 cases, adoption/provenance, risk floors, independent verification, permissions, contribution authority and recovery. Add executor-neutral and organization-wide scenarios without weakening gates. See executor-neutral-review.md for structural evidence and behavioral test instructions. Earlier candidate records remain historical, not current test results.
+
+## rc.5 experimental testing publication
+Restore original portable safeguards, correct adoption wording, retain previous test inputs and add organizational cases. See rc5-review.md. Maintainer explicitly authorizes merging the testing candidate before full external validation; no claim of demonstrated efficacy or production certification. Later official stable release requires the normal gates. Current changes are an experimental candidate, not a final release tag.

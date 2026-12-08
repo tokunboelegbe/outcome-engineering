@@ -2,11 +2,14 @@
 
 An open methodology for building continuously improving AI-native organizations.
 
-**v0.1.1-rc.2 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+**v0.1.1-rc.5 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
 
 Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
 
 **Understand why. Plan the work. Prove the outcome. Make success repeatable.**
+
+## Apply it across your organization
+Start with a valuable recurring business outcome, not a tool or an individual task. Map the capabilities that produce it, connect them through shared records, establish quality criteria and compare how qualified humans, agents and software perform. Make progress and failures visible to authorized participants. Improve the system from verified results; expand autonomy only when evidence and safeguards support it. The same ten-stage lifecycle applies.
 
 ## Start here
 1. Choose an official release tag, or an explicitly identified candidate commit for internal testing; read the methodology and skill from that same revision. This branch is a proposal, not a released version.

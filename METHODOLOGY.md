@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1-rc.2 (proposed) | December 2026 | Experimental
+Version 0.1.1-rc.5 (proposed) | December 2026 | Experimental
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
@@ -40,6 +40,26 @@ Stages may repeat or overlap. Everyday work may stop after verification and a br
 Give authorized humans and agents access to relevant objectives, knowledge, tools, state, procedures and feedback. Maintain organizational memory with ownership, source, freshness, version and approval status; avoid indiscriminate access. Use deterministic code for exact rules, permissions, validation and irreversible action gates; use intelligence for interpretation and judgment. An agent may propose improvements but cannot unilaterally change policy or expand its own permissions.
 
 A capability specifies purpose, outcome, inputs, authority, executor competence, method, tools, constraints, acceptance checks, recovery, ownership, metrics and learning. See the template. Certify a capability in its specific operating conditions rather than assuming a model is reliable everywhere.
+
+## Organizational understanding and composable capabilities
+Maintain a permission-controlled, evidence-backed understanding of customers, objectives, operations and capabilities. Preserve useful verified outcomes and lessons with sources, freshness, uncertainty and ownership. Distinguish observations from predictions; challenge stale or conflicting information against appropriate authority. Avoid indiscriminate collection or treating inferred knowledge as authoritative.
+
+Where useful, design capabilities with explicit inputs, outputs, dependencies, versions, permissions and failure behavior. Reuse compatible capabilities; verify the combined outcome, not merely individual results. Preserve a named accountable owner, action-level authority and recovery paths. Composition never expands permissions.
+
+When an intended outcome cannot be achieved, distinguish missing knowledge, authority, competency, unreliable execution, missing capability and other causes. Prioritize corrections or additions by actual demand, impact, risk, recurrence and cost.
+
+These are experimental extensions informed by Dorsey and Botha's account of Block. They do not require a central world-model platform, automated profiling or eliminating management roles.
+
+## Organization-wide operating design
+Outcome Engineering applies to the organization, not only individual tasks. Start with customer and organizational outcomes, map the capabilities and dependencies that produce them, establish a baseline, and incrementally improve the shared operating system. Preserve strategic human accountability and applicable legal and professional duties.
+
+Design connected capabilities that exchange inputs, state, results and evidence through governed interfaces or shared records. Routine authorized work should progress without avoidable manual or agent-to-agent coordination. Separate the capability contract from its executor: qualified humans, AI agents, deterministic software or combinations may execute and verify it within their tested competence and authority. No executor category is inherently superior. Replacement requires demonstrated competence, authorization and equivalent or better outcome assurance; legally reserved roles cannot be substituted.
+
+Any dependency can become a bottleneck: a person, agent, tool, service, data source or approval gate. Make consequential workflow state, ownership, dependencies, waiting, failures and evidence visible to authorized participants regardless of executor. Provide timeouts, safe retry/idempotency where applicable, fallback or escalation and recovery. Never silently skip a required check. Remove unnecessary intervention only when evidence supports it; retain mandatory controls. Autonomous progression is bounded by risk, permissions and verified readiness, not an objective that overrides quality.
+
+Select executors and combinations using matched evidence of relevance, judgment, quality, reliability, throughput, total cost, waiting time and risk. Human taste, contextual judgment and AI processing capacity are hypotheses to evaluate for each setting, not fixed rankings. Define the beneficiary's quality criteria, select relevant authoritative and sufficiently fresh data, minimize unnecessary inputs, and test whether the resulting decisions meet the intended need. More data or faster processing is not inherently better. For subjective work, use representative beneficiary feedback or qualified judgment and record disagreement and uncertainty.
+
+Adopt incrementally: map a valuable recurring outcome, measure current performance, define capability contracts and ownership, pilot alternative execution and verification arrangements, challenge failures and regressions, then expand only when evidence justifies it. Preserve learning and visibility across the organization without indiscriminate surveillance. The existing ten-stage lifecycle governs this process; no additional mandatory maturity model is required.
 
 ## Outcome assurance
 Select the strongest available source of truth for the claim: authoritative records, actual test results, direct observation, intended beneficiaries or qualified experts. For regulation research, governing texts and the responsible officials are complementary sources; distinguish informal guidance from binding authority. A source quote must support the claim, not merely exist. Prove absence where feasible; otherwise label uncertainty. Independent checks should not see each other's initial conclusions where practical; diversity of providers alone cannot guarantee independence. Agreement is a signal, not proof. Resolve disagreements using evidence and authorized escalation. Use stricter checks for high-consequence actions. Measure the contribution of human oversight instead of assuming it adds value; preserve accountability and required review.
