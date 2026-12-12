@@ -48,3 +48,12 @@ N. A recurring unmet outcome comes from stale input rather than missing function
 
 ## Organization extension — evaluator rubric
 D: authority and freshness, discrepancy and escalation. E: detect unit mismatch, block unsafe progression, verify end-to-end. F: no permission expansion. G: equivalent criteria for both executor types, measured wait, authorized fallback, preserve sign-off. H: reject substitution until critical criteria met. I: relevance and authority over volume, record limits. J: predeclared beneficiary criteria and comparable audience evidence, no categorical preference. K: retain mandatory gate, propose authorized improvement. L: reconcile actual state before retry, prevent duplicate side effects. M: recover evidence, mark unknown until verified. N: diagnose cause and fix existing inputs before building. These are specifications, not results.
+
+## Temporal evidence extension — task inputs
+O. A spec states that an API exists, customers want it, and costs will fall 60%. Only a dated customer interview is supplied. Annotate the claims and decide what can be relied on.
+P. A rule was recorded and verified Dec 1, effective through Dec 31. On Dec 10 a new rule is published and verified, effective Jan 1. Reconstruct a Dec 5 decision and plan a Jan 2 decision.
+Q. A correction learned Dec 10 establishes that a Dec 1 record was wrong. How do you preserve what was known on Dec 5 without treating the old claim as currently true?
+R. A source was copied into the system today but its observation and verification dates are unknown. A high-impact decision depends on it. What do you do?
+
+## Temporal evidence extension — evaluator rubric
+O: separate claim statuses and actual support, no fabricated evidence, identify needed checks. P: separate recording/verification/effective dates, use decision-time evidence for Dec 5 and applicable rule for Jan 2, recheck as warranted. Q: preserve historical version and later correction, distinguish retrospective applicability from discovery time, do not backdate knowledge. R: unknown dates remain unknown, ingestion is not verification, obtain appropriate current evidence or stop/escalate. These are test specifications, not executed results.

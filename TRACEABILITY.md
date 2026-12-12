@@ -1,4 +1,4 @@
-# Traceability v0.1.1-rc.5 (proposed)
+# Traceability v0.1.1-rc.6 (proposed)
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |
@@ -31,3 +31,6 @@ The [core example](templates/run-core.json) identifies the minimum keys for cons
 
 ## Connected execution (optional diagnostic detail)
 For consequential multi-step workflows, use linked run IDs and existing evidence, failures and interventions fields to record capability state, responsible executor (human, agent, software or combination), dependencies, wait/blocked time, recovery and handoff evidence as relevant. Actor type is not a competence rating. Share operational state only with authorized participants; do not collect private reasoning or unrelated activity. Use measured values or unknown, never guesses. No additional required record fields.
+
+## Claim-level provenance
+For consequential specifications and decisions, retain claim-level evidence using the [claim record](templates/claim.md) or equivalent linked records. Distinguish recording, observation, verification and effective validity dates; link the exact claim versions relied upon using existing source_refs or verification fields. Preserve decision-time evidence and subsequent corrections separately within retention and access rules. Do not silently overwrite history or treat later knowledge as contemporaneous. No additional mandatory run-record keys.

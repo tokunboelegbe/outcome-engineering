@@ -2,7 +2,7 @@
 
 An open methodology for building continuously improving AI-native organizations.
 
-**v0.1.1-rc.5 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+**v0.1.1-rc.6 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
 
 Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
 
@@ -11,8 +11,10 @@ Build systems in which humans and AI agents achieve the right outcomes safely, c
 ## Apply it across your organization
 Start with a valuable recurring business outcome, not a tool or an individual task. Map the capabilities that produce it, connect them through shared records, establish quality criteria and compare how qualified humans, agents and software perform. Make progress and failures visible to authorized participants. Improve the system from verified results; expand autonomy only when evidence and safeguards support it. The same ten-stage lifecycle applies.
 
+Consequential specifications and decisions distinguish verified claims from assumptions and retain dated evidence, validity and decision-time knowledge. See the [claim record](templates/claim.md).
+
 ## Start here
-1. Choose an official release tag, or an explicitly identified candidate commit for internal testing; read the methodology and skill from that same revision. This branch is a proposal, not a released version.
+1. Choose an official release tag, or an explicitly identified candidate commit for authorized testing; read the methodology and skill from that same revision. Verify release status before claiming a candidate is released.
 2. Retrieve the standalone [skill](skills/outcome-engineering/SKILL.md) as plain text (no clone, dependencies or code execution required). Follow [adoption guidance](ADOPTION.md): install where supported, or apply the full skill in the current session. Verify persistence separately.
 3. Use the [capability template](templates/capability.md) for valuable recurring work.
 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack.md).
