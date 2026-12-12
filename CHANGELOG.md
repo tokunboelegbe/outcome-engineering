@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.6 — proposed, not released
+Add claim-level evidence provenance and temporal integrity, decision-time reconstruction, proportionate revalidation and controlled test specifications. Based on maintainer-relayed review feedback and maintainer's temporal clarification (recorded 2026-12-11; original review date and independent evidence unknown). No efficacy claim; independent challenge pending.
+
 ## 0.1.1-rc.5 — experimental testing candidate
 Restore portable safeguards from v0.1.0, clarify authority over gates, add organizational test inputs and record the limited non-drafter challenge. Maintainer authorized early public testing; efficacy and external installation remain unverified.
 

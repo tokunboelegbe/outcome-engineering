@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1-rc.5 (proposed) | December 2026 | Experimental
+Version 0.1.1-rc.6 (proposed) | December 2026 | Experimental
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
@@ -12,7 +12,7 @@ A completed task can fail its purpose. Agents and people may lack context, reinv
 1. Purpose before work: understand the beneficiary, intended use and acceptance criteria.
 2. Discovery before invention: seek existing procedures, tools and the best available authority.
 3. Planning before execution: choose methods, resources, evidence and failure handling.
-4. Evidence before acceptance: verify outcomes rather than activity, confidence or agreement.
+4. Evidence before reliance and acceptance: establish support for consequential claims and verify outcomes rather than activity, confidence or agreement.
 5. Capability over repetition: retain proven methods when reuse is worthwhile.
 6. Governance before autonomy: enforce permissions and deterministic rules in software; allow judgment within boundaries.
 7. Testing before production: challenge both executors and reviewers.
@@ -60,6 +60,13 @@ Any dependency can become a bottleneck: a person, agent, tool, service, data sou
 Select executors and combinations using matched evidence of relevance, judgment, quality, reliability, throughput, total cost, waiting time and risk. Human taste, contextual judgment and AI processing capacity are hypotheses to evaluate for each setting, not fixed rankings. Define the beneficiary's quality criteria, select relevant authoritative and sufficiently fresh data, minimize unnecessary inputs, and test whether the resulting decisions meet the intended need. More data or faster processing is not inherently better. For subjective work, use representative beneficiary feedback or qualified judgment and record disagreement and uncertainty.
 
 Adopt incrementally: map a valuable recurring outcome, measure current performance, define capability contracts and ownership, pilot alternative execution and verification arrangements, challenge failures and regressions, then expand only when evidence justifies it. Preserve learning and visibility across the organization without indiscriminate surveillance. The existing ten-stage lifecycle governs this process; no additional mandatory maturity model is required.
+
+## Evidence provenance and temporal integrity
+For consequential claims in specifications, decisions and shared knowledge, identify evidence status and source, when recorded, observed and verified, and applicable validity when known. Distinguish reported, inferred, assumed, hypothetical and unknown claims from verified ones. Recheck material stale or conflicting claims before reliance. Preserve prior versions and what was knowable at decision time; never backdate later evidence.
+
+A consequential claim is one whose error could materially change a requirement, decision, risk or outcome. Mark its evidence status in the specification or through a linked claim record; distinguish requirements and decisions from factual assertions. A source reference must actually support the claim. Record the verification method, limitations and scope; verified does not mean permanently true. Record the source publication or effective date separately where relevant. Use actual timestamps with timezone or explicit date precision; unknown is null, not the ingestion date. A validity period describes applicability, not when the organization learned of it. Set revalidation triggers or review dates according to volatility, risk and intended use; a missing expiry is not proof of indefinite validity.
+
+Keep the original claim version, evidence reference and decision-time snapshot when correcting or superseding knowledge, subject to authorized retention, privacy and deletion requirements. Record when a correction was learned and when it applies; later evidence may establish earlier facts but must not be represented as available to the original decision-maker. Evaluate historical decisions against evidence available then, and current decisions against evidence relevant now. Preserve conflicting evidence and unresolved uncertainty. Use existing records where possible; no mandatory database architecture or citation for every sentence. See [claim record](templates/claim.md).
 
 ## Outcome assurance
 Select the strongest available source of truth for the claim: authoritative records, actual test results, direct observation, intended beneficiaries or qualified experts. For regulation research, governing texts and the responsible officials are complementary sources; distinguish informal guidance from binding authority. A source quote must support the claim, not merely exist. Prove absence where feasible; otherwise label uncertainty. Independent checks should not see each other's initial conclusions where practical; diversity of providers alone cannot guarantee independence. Agreement is a signal, not proof. Resolve disagreements using evidence and authorized escalation. Use stricter checks for high-consequence actions. Measure the contribution of human oversight instead of assuming it adds value; preserve accountability and required review.

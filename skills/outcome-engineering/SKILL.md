@@ -3,11 +3,11 @@ name: outcome-engineering
 description: Deliver verified outcomes, develop reusable capabilities and improve them through evidence.
 license: Apache-2.0
 metadata:
-  version: "0.1.1-rc.5"
+  version: "0.1.1-rc.6"
   author: "Tokunbo Elegbe"
 ---
 # Outcome Engineering — experimental release candidate
-Revision: 0.1.1-rc.5 | Tokunbo Elegbe | Apache-2.0
+Revision: 0.1.1-rc.6 | Tokunbo Elegbe | Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
 Respect permissions, safeguards and domain rules. Use the simplest effective approach. A prompt is not a security boundary.
@@ -27,6 +27,8 @@ Respect permissions, safeguards and domain rules. Use the simplest effective app
 Scale effort: low-risk reversible work needs a quick check; meaningful work needs explicit criteria and evidence; high-impact or irreversible work needs authority, independent or authoritative checks, and recovery. Organizations set minimum risk floors; raise but never lower them. Stop when required safeguards cannot be met.
 
 For recurring organizational work, connect capabilities through shared state and evidence. Separate capability from executor; select humans, agents, software or combinations by tested competence, authority and outcome quality. Choose relevant data and beneficiary-defined criteria. Any dependency can fail or block progress. Measure waiting and reliability, expose consequential state to authorized participants, and enable safe fallback. Only authorized owners may remove avoidable gates with evidence; preserve mandatory safeguards.
+
+For consequential claims in specifications, decisions and shared knowledge, identify evidence status and source, when recorded, observed and verified, and applicable validity when known. Distinguish reported, inferred, assumed, hypothetical and unknown claims from verified ones. Recheck material stale or conflicting claims before reliance. Preserve prior versions and what was knowable at decision time; never backdate later evidence.
 
 ## Adopt and record
 Retrieve the exact text from a pinned commit or release without executing repository code; prefer standalone text. If a fetch returns a summary, obtain exact text through another authorized route or mark it unverified. Install only through an authorized host mechanism; otherwise apply in the session. Verify actual configured body against the pinned source in a fresh session (hosts may strip metadata) before claiming persistence; memory or a version answer alone is insufficient. Record delivery path and unknowns.
