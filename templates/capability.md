@@ -21,3 +21,11 @@
 
 ## Decision to systemize
 Expected recurrence, value, risk, cost, alternatives and reason to proceed or stop.
+
+## Optional assurance extensions (risk-proportionate)
+- Sandbox / isolated dependencies, allowed effects, production boundaries and synthetic fixtures:
+- Independent expected results, holdout, regression and integration test evidence:
+- Target artifact/version, environment, beneficiary role, status evidence and acceptance authority:
+- Reusable approval contract (if applicable): owner, versioned decision rules/rubric, labelled positive/negative/uncertain examples, scope, exclusions, mandatory gates, disagreement/exception route, independent reference tests, revalidation triggers:
+- Recurring continuity contract (if applicable): cadence/window, accountable owner, freshness, actual run receipt, missed-run detector and monitor owner, safe recovery and escalation:
+- Outcome quality, false approvals/rejections, avoidable interventions and full cost baseline / comparison:

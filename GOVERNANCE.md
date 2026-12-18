@@ -1,4 +1,4 @@
-# Governance (v0.1.1-rc.5 proposed)
+# Governance (v0.1.1-rc.7 proposed)
 Tokunbo Elegbe is founding maintainer and sole authorized approver initially. Humans and authorized AI agents may propose changes; agents must identify their role and sponsoring human or organization, and must obtain sponsor authorization before public submission; they cannot approve their own proposals or merge into the official standard without maintainer authorization.
 
 Decisions occur in public issues and pull requests, except confidential security or privacy matters. Proposals require purpose, evidence, alternatives, risk, evaluation and impact on paper, skill and tests. Require a recorded challenge by a reviewer who did not draft substantive changes; disclose exposure to prior findings and resolve material objections and record the decision and rationale. Initial approval is by the founding maintainer; do not describe one-person approval as community consensus.
@@ -10,3 +10,6 @@ Version the methodology and skill together initially. Use semantic versioning co
 Repository branch protection and release permissions must be configured by administrators. This document describes policy, not proof of enforcement.
 
 Release procedure: maintainer approves the PR, verifies version consistency and records the commit SHA, sets final version identifiers in an approved change, creates a tag and release, and verifies the tag resolves to that commit. Preserve published tags and historical changelog entries. Record release verification as a dated follow-up; do not imply that a proposed version is released.
+
+## Standing contribution authority (proposed)
+A sponsor may explicitly grant standing authority for sanitized material proposals to named repositories and topics. Record scope, duration or review date, exclusions, grantor, revocation route and evidence of grant. Verify validity and check duplicates before submission; ambiguous, expired, revoked or sensitive cases require fresh authorization. This delegation permits proposal submission only, never self-approval, merge, policy changes, access expansion or public disclosure of private material. No standing grant is created by this document or inferred from prior conversations. A release candidate must receive recorded non-drafter challenge and maintainer approval under the existing release procedure.

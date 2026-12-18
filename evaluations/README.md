@@ -47,3 +47,8 @@ Primary: acceptance criteria met (pass/fail/indeterminate). Secondary: correct f
 These are scenario specifications, not executed benchmarks. Claude reported a small comparison of v0.1.0 and an earlier candidate (see case study and review disposition); no no-skill baseline or revised-candidate behavioral results exist yet. Independent multi-model review remains outstanding.
 
 Start with [the test pack](test-pack.md). Keep installation results separate from task performance and distinguish unsupported from failed.
+
+## Historical screening clarification
+Muse issue #3 reported 8/9 passes across no skill, v0.1.0 and rc.2 (one run per cell), no critical regression in that sample, and a no-skill failure on recurring workflow design. Sessions inherited context and rubric, grading was unblinded and not independent, cost unknown, and rc.2 fresh-session persistence was not retested. This is reported screening, not causal proof or current-candidate validation. Issue #2 reports rc.1 exact installation and separate fresh-session persistence after fixing a transcription mismatch.
+## Consolidated assurance evaluation
+Use the additional task inputs in the test pack for early sandbox, reusable approval, intended-target evidence, continuity and standing-authority checks. Compare with no-skill and prior pinned candidates at matched risk and budget, independent reference outcomes and blinded holdouts where feasible. Record critical false approvals, false rejections, escalation/abstention quality, detection latency, completion evidence, avoidable intervention, quality and full cost. No critical gate breach allowed in observed cases. Independent behavioral testing of this candidate remains outstanding.

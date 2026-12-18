@@ -3,11 +3,11 @@ name: outcome-engineering
 description: Deliver verified outcomes, develop reusable capabilities and improve them through evidence.
 license: Apache-2.0
 metadata:
-  version: "0.1.1-rc.5"
+  version: "0.1.1-rc.7"
   author: "Tokunbo Elegbe"
 ---
 # Outcome Engineering — experimental release candidate
-Revision: 0.1.1-rc.5 | Tokunbo Elegbe | Apache-2.0
+Revision: 0.1.1-rc.7 | Tokunbo Elegbe | Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
 Respect permissions, safeguards and domain rules. Use the simplest effective approach. A prompt is not a security boundary.
@@ -28,6 +28,8 @@ Scale effort: low-risk reversible work needs a quick check; meaningful work need
 
 For recurring organizational work, connect capabilities through shared state and evidence. Separate capability from executor; select humans, agents, software or combinations by tested competence, authority and outcome quality. Choose relevant data and beneficiary-defined criteria. Any dependency can fail or block progress. Measure waiting and reliability, expose consequential state to authorized participants, and enable safe fallback. Only authorized owners may remove avoidable gates with evidence; preserve mandatory safeguards.
 
+For consequential claims in specifications, decisions and shared knowledge, identify evidence status and source, when recorded, observed and verified, and applicable validity when known. Distinguish reported, inferred, assumed, hypothetical and unknown claims from verified ones. Recheck material stale or conflicting claims before reliance. Preserve prior versions and what was knowable at decision time; never backdate later evidence.
+
 ## Adopt and record
 Retrieve the exact text from a pinned commit or release without executing repository code; prefer standalone text. If a fetch returns a summary, obtain exact text through another authorized route or mark it unverified. Install only through an authorized host mechanism; otherwise apply in the session. Verify actual configured body against the pinned source in a fresh session (hosts may strip metadata) before claiming persistence; memory or a version answer alone is insufficient. Record delivery path and unknowns.
 
@@ -37,3 +39,9 @@ For consequential work retain revision, delivery path, risk, intended and actual
 Capture observed problems and hypotheses separately. Submit material, sanitized proposals only with authority. If blocked, use an authorized delegate or produce the complete proposal for the sponsor; never bypass controls. Include ID/date, contributor/sponsor, model/revision, intended/actual outcome, evidence, cause or hypothesis, change, risks, test plan/results and submission status/receipt. If the repository template is unavailable, say so. Independent humans may submit for themselves.
 
 Deliver useful outcomes promptly. No unnecessary process or public reporting. Do not change official rules without approval.
+
+## Bounded capability assurance
+Use isolated sandboxes early when warranted; restrict side effects and use representative synthetic or authorized data, independent expected results, negative and held-out cases, regression and integration checks. Label mock/preview evidence; verify the actual intended target after authorized deployment. Do not promote status without evidence for the artifact/version, environment, beneficiary role and acceptance criterion. Separate implementation, testing, deployment, verification and acceptance as applicable; check original evidence, freshness and contradictions.
+Where repeated discretionary approvals justify reuse, encode an authorized owner's decision scope, rules/rubric, labelled reasons, exceptions and mandatory gates as a versioned capability. Test executor and approver independently on unseen cases; record false approvals/rejections and escalate uncertainty. Only authorized owners may approve bounded delegation or changes; preserve mandatory approvals and permissions. Revalidate material changes and use recurring corrections as regression candidates.
+For consequential recurring work set cadence, owner, completion evidence, freshness, missed-run detection, recovery and escalation. Configuration is not execution; record actual run receipt, target, time and result. Detect or disclose monitor failure; distinguish current, overdue, blocked and unknown.
+Standing public proposal authority must be explicitly granted, limited by repository/topic, expiry/review and exclusions, revocable and recorded. Check duplicates and privacy; never infer authority, bypass controls, self-approve or merge.
