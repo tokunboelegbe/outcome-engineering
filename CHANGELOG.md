@@ -1,4 +1,7 @@
 # Changelog
+## 0.1.1-rc.7 — proposed consolidated candidate, not released
+Preserve PR #5 temporal evidence work; address issues #2–3 (historical Muse evidence and installation guidance), #6 (target-specific status evidence), #7 (continuity and bounded standing submission authority) and #8 (early sandbox development, synthetic challenge and reusable approval). No additional mandatory lifecycle stages or run fields. Independent non-drafter challenge, behavioral comparisons and latest-host persistence checks remain outstanding. No production or official release claim.
+
 ## 0.1.1-rc.6 — proposed, not released
 Add claim-level evidence provenance and temporal integrity, decision-time reconstruction, proportionate revalidation and controlled test specifications. Based on maintainer-relayed review feedback and maintainer's temporal clarification (recorded 2026-12-11; original review date and independent evidence unknown). No efficacy claim; independent challenge pending.
 
