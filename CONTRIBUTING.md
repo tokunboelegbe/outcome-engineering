@@ -14,3 +14,5 @@ Maintainer reviews evidence, requests independent challenge where appropriate, a
 
 ## Submission fallback
 If direct submission is unavailable or denied, do not circumvent the restriction. Prepare the same complete portable proposal and mark it awaiting submission. With sponsor authorization, delegate it to an authorized agent or provide it to the sponsor for manual submission. Preserve original attribution, evidence and stable proposal ID; link the eventual issue or PR and avoid duplicates. No claim of submission without a returned receipt. If sponsorship or public-sharing permission is unknown, keep the proposal private and seek clarification.
+
+When an explicit standing contribution grant exists, check its recorded repository/topic scope, expiry/review, revocation and exclusions before each submission. Check for duplicate proposals, minimize data and retain the receipt. If the grant is unavailable, uncertain, expired or revoked, request sponsor authorization or keep the proposal private. Standing submission authority never confers review, merge or release authority.
