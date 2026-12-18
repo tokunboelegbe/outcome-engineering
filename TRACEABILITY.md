@@ -1,4 +1,4 @@
-# Traceability v0.1.1-rc.6 (proposed)
+# Traceability v0.1.1-rc.7 (proposed)
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |
@@ -34,3 +34,6 @@ For consequential multi-step workflows, use linked run IDs and existing evidence
 
 ## Claim-level provenance
 For consequential specifications and decisions, retain claim-level evidence using the [claim record](templates/claim.md) or equivalent linked records. Distinguish recording, observation, verification and effective validity dates; link the exact claim versions relied upon using existing source_refs or verification fields. Preserve decision-time evidence and subsequent corrections separately within retention and access rules. Do not silently overwrite history or treat later knowledge as contemporaneous. No additional mandatory run-record keys.
+
+## Optional assurance and continuity evidence
+Use linked existing records to bind each material status promotion to exact revision, environment, intended beneficiary/role, criterion, observation/verification time, original evidence, decision author and scope. Record mock versus integration versus intended-target tests separately. Preserve rejected, stale, contradictory and corrected records. For recurring outcomes include cadence/window, actual invocation identity, target, outcome, receipt, freshness, detection/recovery/escalation and monitor status. For delegated approvals retain the approved rubric/version, owner, scope, evidence, decision and exception reason. Use existing fields and links; no new mandatory run keys.
