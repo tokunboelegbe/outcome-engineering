@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1-rc.6 (proposed) | December 2026 | Experimental
+Version 0.1.1-rc.7 (proposed) | December 2026 | Experimental
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. Its combined effectiveness has not yet been established.
@@ -15,7 +15,7 @@ A completed task can fail its purpose. Agents and people may lack context, reinv
 4. Evidence before reliance and acceptance: establish support for consequential claims and verify outcomes rather than activity, confidence or agreement.
 5. Capability over repetition: retain proven methods when reuse is worthwhile.
 6. Governance before autonomy: enforce permissions and deterministic rules in software; allow judgment within boundaries.
-7. Testing before production: challenge both executors and reviewers.
+7. Testing before production: experiment safely in isolation; challenge both executors and reviewers before release.
 8. Traceability before diagnosis: identify the versions, evidence and actions that produced results.
 9. Learning beyond correction: address root causes and validate improvements.
 10. Simplicity before complexity: stop when further effort has insufficient value.
@@ -30,7 +30,7 @@ A completed task can fail its purpose. Agents and people may lack context, reinv
 | Verify | Check against acceptance criteria and authoritative evidence. For consequential work, use independent execution or checks as appropriate. Escalate unresolved discrepancies; label unverified results. |
 | Evaluate | Assess recurrence, value, risk, variability, maintenance cost and alternatives. Decide whether to reuse, improve, systemize or stop. |
 | Systemize | Encode proven knowledge in the simplest suitable guide, SOP, skill, automation or software. Define stable rules, variable inputs and ownership. |
-| Challenge | Test in isolated environments with synthetic or authorized data, edge cases, known errors, correlated failures and permission violations. Record results and unresolved risks. |
+| Challenge | Test in isolated environments with synthetic or authorized data, edge cases, known errors, correlated failures and permission violations. Distinguish simulations, integration tests and intended-target evidence. Record results and unresolved risks. |
 | Deploy | Obtain authorization, set release gates, monitor and establish rollback or recovery. Start with limited exposure where warranted. |
 | Improve | Compare production outcomes with targets and baseline; investigate causes, test changes, approve and version improvements; monitor recurrence. |
 
@@ -88,3 +88,11 @@ This methodology is experimental and open to evidence-based revision. The foundi
 
 ## Quality by design and evidence-led prioritization
 Define acceptance criteria, baseline and tests during planning, before building. Record test conditions and failures. Preserve potential improvements in an existing backlog; distinguish hypotheses from observations, prioritize according to evidence, expected value, cost and risk, and revisit when new evidence arrives. Avoid building speculative infrastructure. Organization-defined action risk floors cannot be lowered by an executor.
+
+## Sandbox-driven development and reusable approval
+Use an isolated sandbox early in discovery, planning, execution and improvement when risk, recurrence or uncertainty warrants it. Recreate production-relevant interfaces, state and dependencies where useful; document what is mocked or absent. Restrict credentials, network destinations, permissions and side effects; do not write test data to live systems or contact real customers. Use realistic synthetic or specifically authorized data, predeclared expected outputs, negative, boundary, compound, permission and recovery cases, known failures, regression and held-out cases. Preserve fixture and version provenance; prevent evaluation leakage. Test integration fidelity, not only isolated behavior. Synthetic testing is incomplete evidence; validate actual intended-target behavior after authorized deployment and monitor drift.
+Treat repeated discretionary approval as a candidate capability. An authorized owner defines its purpose, scope, restrictions, mandatory gates, escalation authority, positive/negative/uncertain examples and reasons. Encode exact rules deterministically and judgment in a versioned rubric; obtain independent reference judgments and test both executor and approver on unseen cases. Resolve disagreement with authoritative sources and beneficiary criteria, not merely manager agreement. Review false approvals/rejections by severity, abstention and quality alongside cost and interventions. Only the authorized owner can approve a bounded decision capability for routine use. It cannot grant authority, change policy, waive mandatory human or independent review, or approve its own changes. Preserve uncertain, novel, consequential and out-of-scope decisions for required review; revalidate after material change or drift. Repeated corrections are candidates for root-cause investigation and regression tests, not permission to expand autonomy.
+
+## Target-specific assurance and continuity
+For consequential work, separate status of planned, implemented, tested, deployed, independently verified and accepted as applicable; these are evidence states, not additional mandatory lifecycle stages. Bind status to the named artifact/revision, intended environment, beneficiary role, acceptance criterion, time, evidence and authorized decision. A mock, preview, successful HTTP code, configured schedule or signed assertion does not establish actual target outcome. Where warranted use fresh independent intended-user journeys, inspect original observations against claims, and keep verifier, policy and identity outside candidate control. Reject contradictory, missing, stale, replayed or substituted evidence; mark unknown or blocked rather than promote status. Correct with a new record and retest without erasing history. Beneficiary or authorized delegate accepts the precise evidence where acceptance is required. Proportionate simple checks suffice for low-risk work.
+For consequential recurring outcomes specify cadence/window, owner, freshness threshold, actual completion receipt, missed-run detection, monitored dependencies, safe recovery, escalation and monitoring owner. Distinguish configured, running (current evidence), completed, overdue, blocked and unknown. A configuration is not an invocation. Record target, run ID, time, result and evidence; detect or disclose monitor failure, use independent monitoring when justified, prevent duplicate side effects. Track recurring status checks, intervention rate, false approvals/rejections, outcome correctness, detection latency and total cost at comparable risk/quality. Prefer existing tools over new infrastructure.
