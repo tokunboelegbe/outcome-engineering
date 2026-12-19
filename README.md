@@ -2,7 +2,7 @@
 
 An open methodology for building continuously improving AI-native organizations.
 
-**v0.1.1-rc.7 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+**v0.1.1-rc.8 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
 
 Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
 
@@ -23,3 +23,6 @@ Consequential specifications and decisions distinguish verified claims from assu
 The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. This release is a hypothesis to test, not a certified standard. No automated telemetry is included.
 
 [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+
+## Learn from failed outcomes
+Test whether the requested result is the right goal, qualify existing methods and experts, and capture meaningful assurance failures even when initial checks passed. See the [case study](case-studies/creative-output-vs-adoption.md) and [incident template](templates/outcome-assurance-incident.md).

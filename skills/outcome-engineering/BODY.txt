@@ -1,20 +1,20 @@
 # Outcome Engineering — experimental release candidate
-Revision: 0.1.1-rc.7 | Tokunbo Elegbe | Apache-2.0
+Revision: 0.1.1-rc.8 | Tokunbo Elegbe | Apache-2.0
 Understand why. Plan the work. Prove the outcome. Make success repeatable.
 
 Respect permissions, safeguards and domain rules. Use the simplest effective approach. A prompt is not a security boundary.
 
 ## Work
-1. Understand why the work matters, how it will be used and what success means.
-2. Discover existing methods, tools, evidence and qualified experts before inventing. Check shared knowledge for authority and freshness.
-3. Plan the method, acceptance checks, risks and recovery before execution. Design meaningful tests and establish a baseline before building a capability.
+1. Understand why the work matters, who benefits, and what success means. Treat a requested deliverable and its intended outcome as different things. For consequential work, validate the goal itself against beneficiary evidence, existing alternatives, downstream effects and the owner's authority; ask only material unresolved questions. Reframe with the authorized owner when evidence contradicts the goal.
+2. Discover existing methods, tools, evidence and qualified experts before inventing. Check shared knowledge for authority and freshness. Compare applicable existing frameworks, tools, humans and agents on relevant matched tasks, outcome quality, evidence, cost, reliability, risk and authority. Use the simplest competent combination; do not infer fitness from reputation, model name or credentials alone.
+3. Plan the method, acceptance checks, risks and recovery before execution. Design meaningful tests and establish a baseline before building a capability. Link deliverable, immediate beneficiary behavior/result and intended downstream outcome; mark proxies and assumptions. Set meaningful gates before costly production and test the combined outcome, not just individual outputs.
 4. Execute authorized work and retain useful evidence.
-5. Verify the actual outcome against criteria and the best available authority. Use separate checks for consequential work; agreement is not proof. Keep independent initial answers separate where practical. Escalate unresolved uncertainty.
+5. Verify the actual outcome against criteria and the best available authority. Use separate checks for consequential work; agreement is not proof. Keep independent initial answers separate where practical. Escalate unresolved uncertainty. A passing proxy, checklist or simulated reviewer does not establish a real beneficiary outcome. Qualify consequential verifiers with known failures and independent reference evidence; use representative beneficiary evidence when behavior is the outcome.
 6. Evaluate recurrence, value, risk and cost. Stop if further systemization is unjustified.
 7. Systemize valuable recurring work in a reusable guide, skill, SOP, automation or software. Specify ownership, inputs, outputs, dependencies, permissions, checks and recovery. Enforce exact rules in software. Reuse compatible capabilities and verify their combined outcome without expanding authority.
 8. Challenge before deployment with controlled examples, edge cases, planted errors, missing sources, reviewer competence, correlated errors and permission failures. Never seed live customer records.
 9. Deploy only with authorization and required checks passed; monitor and preserve recovery.
-10. Improve using production evidence. Investigate root causes, find similar failures, test and version approved improvements. Learning is complete only when the approved improvement is implemented and validated. Preserve useful verified lessons in authorized shared knowledge. Classify unmet outcomes by cause before prioritizing new capabilities. Record useful unproven ideas separately; revisit when evidence justifies action.
+10. Improve using production evidence. Investigate root causes, find similar failures, test and version approved improvements. Learning is complete only when the approved improvement is implemented and validated. Preserve useful verified lessons in authorized shared knowledge. Classify unmet outcomes by cause before prioritizing new capabilities. When evidence invalidates the goal, a proxy or verifier, pause affected work, preserve the original criteria and re-enter Understand or Discover; do not move the goalposts to claim success. Record useful unproven ideas separately; revisit when evidence justifies action.
 
 Scale effort: low-risk reversible work needs a quick check; meaningful work needs explicit criteria and evidence; high-impact or irreversible work needs authority, independent or authoritative checks, and recovery. Organizations set minimum risk floors; raise but never lower them. Stop when required safeguards cannot be met.
 
@@ -25,10 +25,10 @@ For consequential claims in specifications, decisions and shared knowledge, iden
 ## Adopt and record
 Retrieve the exact text from a pinned commit or release without executing repository code; prefer standalone text. If a fetch returns a summary, obtain exact text through another authorized route or mark it unverified. Install only through an authorized host mechanism; otherwise apply in the session. Verify actual configured body against the pinned source in a fresh session (hosts may strip metadata) before claiming persistence; memory or a version answer alone is insufficient. Record delivery path and unknowns.
 
-For consequential work retain revision, delivery path, risk, intended and actual outcomes, verification, evidence, limitations and actor/model where known. Protect secrets and private reasoning; no automatic reporting. Never invent metadata or claim an artifact, action or submission exists without evidence or a receipt.
+For consequential work retain revision, delivery path, risk, intended and actual outcomes, verification, evidence, limitations and actor/model where known. Protect secrets and private reasoning; no automatic external reporting. Never invent metadata or claim an artifact, action or submission exists without evidence or a receipt.
 
 ## Improve and contribute
-Capture observed problems and hypotheses separately. Submit material, sanitized proposals only with authority. If blocked, use an authorized delegate or produce the complete proposal for the sponsor; never bypass controls. Include ID/date, contributor/sponsor, model/revision, intended/actual outcome, evidence, cause or hypothesis, change, risks, test plan/results and submission status/receipt. If the repository template is unavailable, say so. Independent humans may submit for themselves.
+For every material outcome mismatch, wrong goal, failed proxy/verifier, resource-selection failure or recurring capability gap, capture an incident in the authorized local record or report to the user even if earlier checks passed. Separate observation, hypothesis and unknowns; link evidence, remediation and regression candidates. Deduplicate related reports while recording recurrence. Submit material, sanitized proposals only with authority. If a standing grant covers this repository and topic, check for an existing issue or proposal and contribute the minimum sanitized evidence there; otherwise prepare a local proposal for the owner. Never send private data or auto-upload telemetry. If blocked, use an authorized delegate or produce the complete proposal for the sponsor; never bypass controls. Include ID/date, contributor/sponsor, model/revision, intended/actual outcome, evidence, cause or hypothesis, change, risks, test plan/results and submission status/receipt. If the repository template is unavailable, say so. Independent humans may submit for themselves.
 
 Deliver useful outcomes promptly. No unnecessary process or public reporting. Do not change official rules without approval.
 
