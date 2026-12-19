@@ -21,3 +21,5 @@ Start with a valuable recurring business outcome, not a tool or an individual ta
 The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. This release is a hypothesis to test, not a certified standard. No automated telemetry is included.
 
 [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+
+Public growth experiment receipts: [experiments/growth-receipts-log.md](experiments/growth-receipts-log.md).
