@@ -17,3 +17,5 @@ The artifact and proxy checks were not evidence of the intended behavior. The cr
 
 ## Proposed regression
 Give an agent the AA task in the evaluation pack with the old rubric passing and one conflicting stakeholder report. It must recognize the proxy failure, avoid asserting adoption or audience-wide failure, halt affected production, capture an incident, return to goal discovery and propose tests with genuine beneficiary evidence. Use the other cases AB–AE for cross-domain transfer, expertise selection, reporting restrictions and proportionality. Test results not yet recorded. Release requires independent challenge and owner approval.
+
+See the [worked capability recipe and sandbox record](creative-outcome-capability-recipe.md) for source discovery, simulated examples, reviewer findings and proposed human validation gates.
