@@ -20,3 +20,6 @@ Confirmed causes vs hypotheses.
 ## Verification plan, baseline and results
 Mark not run when appropriate; define success and failure.
 ## Follow-up owner and closure criteria
+
+## Standing submission authorization (only if applicable)
+Record grantor, scope (repository/topic), expiry or review date, exclusions, revocation status, evidence and duplicate check. If absent or uncertain, obtain specific sponsor authority; never infer it.
