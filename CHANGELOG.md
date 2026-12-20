@@ -1,4 +1,21 @@
 # Changelog
+
+## 0.1.1-rc.9 — show, don't tell (candidate)
+- Carry forward rc.6–8 temporal evidence, target-specific assurance, continuity, sandbox, approval capabilities, goal validation, recipe qualification and incident learning.
+- Practical adoption, contextual first responses, private voluntary feedback, scoped comparative evidence, application library and maintainer pathway; integrate one-task trial and growth receipts proposals.
+- Correct the scope of historical comparisons and retain all disclosed limitations; add adoption communication regression cases. Candidate not independently behaviorally validated.
+
+## 0.1.1-rc.8 — proposed outcome validation and feedback, not released
+- Build on the consolidated rc.7 candidate without removing prior safeguards.
+- Validate beneficiary goals, distinguish output/proxy/behavior/outcome, qualify experts and tools with matched evidence, and test the combined recipe.
+- Capture material assurance failures locally and contribute only with explicit authority; add a sanitized case, incident template and five evaluation specifications.
+- Evaluation and independent review pending; no release or installation claim.
+## 0.1.1-rc.7 — proposed consolidated candidate, not released
+Preserve PR #5 temporal evidence work; address issues #2–3 (historical Muse evidence and installation guidance), #6 (target-specific status evidence), #7 (continuity and bounded standing submission authority) and #8 (early sandbox development, synthetic challenge and reusable approval). No additional mandatory lifecycle stages or run fields. Independent non-drafter challenge, behavioral comparisons and latest-host persistence checks remain outstanding. No production or official release claim.
+
+## 0.1.1-rc.6 — proposed, not released
+Add claim-level evidence provenance and temporal integrity, decision-time reconstruction, proportionate revalidation and controlled test specifications. Based on maintainer-relayed review feedback and maintainer's temporal clarification (recorded 2026-12-11; original review date and independent evidence unknown). No efficacy claim; independent challenge pending.
+
 ## 0.1.1-rc.5 — experimental testing candidate
 Restore portable safeguards from v0.1.0, clarify authority over gates, add organizational test inputs and record the limited non-drafter challenge. Maintainer authorized early public testing; efficacy and external installation remain unverified.
 

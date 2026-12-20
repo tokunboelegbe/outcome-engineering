@@ -2,34 +2,36 @@
 
 An open methodology for building continuously improving AI-native organizations.
 
-**v0.1.1-rc.5 — proposed experimental update | Founding maintainer: Tokunbo Elegbe | Apache-2.0**
+**Founding maintainer: Tokunbo Elegbe | Apache-2.0**
 
 Build systems in which humans and AI agents achieve the right outcomes safely, consistently and measurably, and improve those systems through evidence.
 
 **Understand why. Plan the work. Prove the outcome. Make success repeatable.**
 
-## Try it in 15 minutes
-Pick one real task and run it with Outcome Engineering: [one-real-task trial](examples/one-real-task-trial.md). Prefer a guided walkthrough? Use the [website quickstart and practical examples](https://tokunboelegbe.com/outcomeengineering/practical-examples) or the [overview](https://tokunboelegbe.com/outcomeengineering).
+Outcome Engineering grew out of practical work across the founder's businesses. Tokunbo reports meaningful benefits from using it and encouraging feedback from other practitioners. The next step is to make those experiences easier to see, reproduce and improve together.
 
-## Which version should I use?
-| Use | Revision | Commit | Notes |
-|---|---|---|---|
-| **Default for trying it** | [v0.1.1-rc.5](https://github.com/tokunboelegbe/outcome-engineering/tree/835b2f04cdd0a4938164e5d97757c89d4fe52439) — public testing candidate | `835b2f0` | Designated by the maintainer for public experimental testing (see [agent.txt](https://tokunboelegbe.com/outcomeengineering/agent.txt)). Not an official release. |
-| **Official tagged release** | [v0.1.0](https://github.com/tokunboelegbe/outcome-engineering/tree/686103708bb79199e0d67a2b8778cb2b62807661) | `6861037` | Stable reference. Has no `ADOPTION.md`, `INSTALL.md` or test pack. |
+## Try it on one real task
+Use the AI and tools you already have. [Try a task in about 15 minutes](examples/one-real-task-trial.md) or explore [real applications and domain-specific starters](case-studies/index.md). If it helps, keep using it. If something fails, help us improve it. You do not need to publish business results, open a public issue or star this repository to use it.
 
-Read all files from one revision; don't mix them, and don't adopt from a moving `main`. Open proposals (rc.6–rc.8) are drafts, not for adoption.
-
+[Give private feedback](https://tokunboelegbe.com/outcomeengineering) (use the feedback form) · [Contribute](CONTRIBUTING.md) · [Become a maintainer](GOVERNANCE.md#path-to-maintainership)
 
 ## Apply it across your organization
 Start with a valuable recurring business outcome, not a tool or an individual task. Map the capabilities that produce it, connect them through shared records, establish quality criteria and compare how qualified humans, agents and software perform. Make progress and failures visible to authorized participants. Improve the system from verified results; expand autonomy only when evidence and safeguards support it. The same ten-stage lifecycle applies.
 
+Consequential specifications and decisions distinguish verified claims from assumptions and retain dated evidence, validity and decision-time knowledge. See the [claim record](templates/claim.md).
+
 ## Start here
-1. Choose an official release tag, or an explicitly identified candidate commit for internal testing; read the methodology and skill from that same revision. This branch is a proposal, not a released version.
+1. Choose an official release tag, or an explicitly identified candidate commit for authorized testing; read the methodology and skill from that same revision. Verify release status before claiming a candidate is released.
 2. Retrieve the standalone [skill](skills/outcome-engineering/SKILL.md) as plain text (no clone, dependencies or code execution required). Follow [adoption guidance](ADOPTION.md): install where supported, or apply the full skill in the current session. Verify persistence separately.
 3. Use the [capability template](templates/capability.md) for valuable recurring work.
 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack.md).
 5. Record consequential runs using [traceability](TRACEABILITY.md), and propose improvements through [contributions](CONTRIBUTING.md) using the [portable proposal](templates/proposal.md).
 
-The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. This release is a hypothesis to test, not a certified standard. No automated telemetry is included.
+The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. Version note: v0.1.1-rc.9 is a public candidate, not the official stable release or a certification. [Evaluation records and limitations](evaluations/README.md) distinguish reported practical benefits from comparative findings. No automated telemetry is included.
 
 [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+
+## Learn from failed outcomes
+Test whether the requested result is the right goal, qualify existing methods and experts, and capture meaningful assurance failures even when initial checks passed. See the [case study](case-studies/creative-output-vs-adoption.md) and [incident template](templates/outcome-assurance-incident.md).
+
+Public growth receipts: [growth experiment log](experiments/growth-receipts-log.md). Public engagement is not a proxy for total adoption or impact.

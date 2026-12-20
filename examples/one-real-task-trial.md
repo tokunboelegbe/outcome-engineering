@@ -2,7 +2,7 @@
 
 No install, no account, no setup. Pick one task you actually need done, run it with Outcome Engineering, and check the result against criteria you wrote down *before* starting.
 
-This is a first-taste trial, not a benchmark. One run tells you whether the method helps *you* on *this* task. It does not prove the method works in general. A negative or "no difference" result is useful evidence too.
+One run helps you decide whether the method is useful for your task. A negative or "no difference" result is useful evidence too.
 
 ## 1. Pick a task (1 minute)
 
@@ -25,9 +25,7 @@ Before you prompt anything, write 2–4 checks a good result must pass. Keep the
 Open a fresh chat with your usual AI. Paste this, then add your task and criteria:
 
 ```text
-Read and apply the full Outcome Engineering skill from this pinned revision:
-https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/SKILL.md
-(v0.1.1-rc.5, commit 835b2f04cdd0a4938164e5d97757c89d4fe52439)
+Read https://tokunboelegbe.com/outcomeengineering/agent.txt and retrieve the full skill and methodology from its designated exact pinned revision.
 
 Record which revision you used and how you received it. If you cannot read the exact text, say so instead of guessing.
 Apply it proportionately to this task:
@@ -58,5 +56,7 @@ Judge the result yourself. Don't let the AI grade its own work as the final word
 ## 5. Share what happened (2 minutes, optional)
 
 [Open a trial report issue](https://github.com/tokunboelegbe/outcome-engineering/issues/new?template=trial-report.md). Negative results and "I couldn't get started" reports are welcome. Remove confidential details first.
+
+You may also use the private feedback inbox on the overview page, or keep your results entirely private. No public attribution is required.
 
 Want more? See the [website quickstart and practical examples](https://tokunboelegbe.com/outcomeengineering/practical-examples), the [adoption guide](../ADOPTION.md), and the [evaluation protocol](../evaluations/README.md) for a rigorous comparison.

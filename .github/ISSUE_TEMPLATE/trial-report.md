@@ -6,13 +6,13 @@ labels: ''
 assignees: ''
 ---
 
-<!-- Takes about 2 minutes. Please remove confidential, customer or personal details. AI-assisted reports: say so and name the model if known. -->
+<!-- This is a PUBLIC GitHub issue. Prefer private feedback? Use the website overview feedback inbox. Takes about 2 minutes. Please remove confidential, customer or personal details. AI-assisted reports: say so and name the model if known. -->
 
 **Task tried** (one line):
 
 **Role** (e.g. software engineer, founder, agent builder, other):
 
-**Revision used** (v0.1.1-rc.5 / v0.1.0 / other / don't know):
+**Revision used** (exact tag or commit / don't know):
 
 **AI tool / model** (if known):
 
