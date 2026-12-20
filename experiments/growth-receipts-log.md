@@ -9,6 +9,8 @@ Public, evidence-first log of wins, misses, verified numbers, and lessons from r
 
 This log is not a methodology release, not an evaluation of Outcome Engineering in general, and not evidence of external adoption.
 
+Later live figures belong on the [status page](status.md). The permanent EXP-004 record is [exp-004.md](exp-004.md).
+
 ---
 
 ## 1. Purpose & Disclosure

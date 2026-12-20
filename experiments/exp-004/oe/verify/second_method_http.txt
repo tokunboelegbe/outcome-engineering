@@ -1,0 +1,40 @@
+second-method check 2026-12-19 13:42:02 PST
+curl GET https://blog.tokunboelegbe.com -> 403 final=https://blog.tokunboelegbe.com/
+curl GET https://tokunboelegbe.medium.com -> 403 final=https://tokunboelegbe.medium.com/
+curl GET https://lovable.dev -> 403 final=https://lovable.dev/
+curl GET https://doi.org/10.1093/qje/qjae044 -> 403 final=https://academic.oup.com/qje/article/140/2/889/7990658
+curl GET https://doi.org/10.1136/amiajnl-2011-000089 -> 403 final=https://academic.oup.com/jamia/article-lookup/doi/10.1136/amiajnl-2011-000089
+curl GET https://doi.org/10.1145/3449287 -> 403 final=https://dl.acm.org/doi/10.1145/3449287
+curl GET https://support.google.com/gemini/answer/15146780 -> 429 final=https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/15146780&q=EhAqCbrBdoAdmAAAAAAEAQA0GKv0m9kGIjCFeRdP5eS9mYBFRLBGAjsEK74qdJAz_tjX-2Zpuzlf2A6pLp5D6tQiWxS8mdx7iJUyAnJSWgFDYIaZj-vrqbeT5gE
+curl GET https://twitter.com/toaborr -> 200 final=https://x.com/toaborr
+curl GET https://x.com/toaborr -> 200 final=https://x.com/toaborr
+curl GET https://x.com/tokunboelegbe -> 200 final=https://x.com/tokunboelegbe
+curl GET https://tokunboelegbe.com/outcomeengineering/practical-examples -> 200 final=https://tokunboelegbe.com/outcomeengineering/practical-examples
+--- DOI handle API (does the DOI exist?)
+10.1093/qje/qjae044 -> responseCode 1 ['https://academic.oup.com/qje/article/140/2/889/7990658']
+10.1136/amiajnl-2011-000089 -> responseCode 1 ['https://academic.oup.com/jamia/article-lookup/doi/10.1136/amiajnl-2011-000089']
+10.1145/3449287 -> responseCode 1 ['https://dl.acm.org/doi/10.1145/3449287']
+10.1109/TSE.1986.6312924 -> responseCode 1 ['http://ieeexplore.ieee.org/document/6312924/']
+== https://blog.tokunboelegbe.com
+HTTP/2 403 
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+server: cloudflare
+cf-ray: a6c9934778af5f1a-IAD
+<title>Attention Required! | Cloudflare</title>
+5210 /tmp/b.html
+== https://tokunboelegbe.medium.com
+HTTP/2 403 
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+server: cloudflare
+cf-ray: a6c99347cd097044-IAD
+<title>Attention Required! | Cloudflare</title>
+5223 /tmp/b.html
+== dns
+198.18.128.37   blog.tokunboelegbe.com
+198.18.128.40   tokunboelegbe.medium.com

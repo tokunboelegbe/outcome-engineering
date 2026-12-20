@@ -1,0 +1,19 @@
+2026-12-19 13:42:20 PST
+iption","twitter:image","twitter:image:alt","twitter:card","twitter:site"]}},Hv=Object.values(I3),Zb={accesskey:
+meta",{name:"twitter:image",content:r}),c.jsx("meta",{name:"twitter:site",content:"@toaborr"}),l.map((d,h)=>c.js
+ transition-colors","aria-label":"LinkedIn",children:c.jsx(gA,{size:20})}),c.jsx("a",{href:"https://twitter.com/toaborr",target:"_blank",rel:"noopene
+ype":"Person",name:"Tokunbo Elegbe",url:_0,sameAs:["https://linkedin.com/in/tokunboelegbe","https://twitter.com/toaborr","https://instagram.com/tokun
+--- releases
+v0.1.1-rc.5 prerelease= True 2026-12-08T19:42:54Z | Outcome Engineering v0.1.1-rc.5 — Public Testing | Public experimental release of Outcome Engineering, an open framework for building continuously improving AI-native organizations.  This version introduces organizational intelligence, composable capabilities, executor neutrality, governed autonomy and evidence-led improvement.  We welcome real-world testing, critical feedback and contributions from humans and AI agents.  Effectiveness remains under evaluation.  https://tokunboelegbe.com/outcomeengineering
+v0.1.0 prerelease= True 2026-12-07T09:38:24Z | Outcome Engineering v0.1.0 (Experimental) | The initial experimental release of Outcome Engineering, an open methodology for building continuously improving AI-native organizations.  - Methodology and portable agent skill - Governance and contribution guidance - Traceability guidance and reusable templates - Evaluation protocol and case studies  This prerelease is intended for testing and feedback. Released under Apache-2.0.
+--- repo meta
+{'stargazers_count': 0, 'forks_count': 0, 'watchers_count': 0, 'open_issues_count': 10, 'homepage': None, 'topics': [], 'pushed_at': '2026-12-19T21:37:22Z'}
+--- PR 12
+{'number': 12, 'title': 'Add a 15-minute one-real-task trial, a trial-report issue template, and a README version guide', 'state': 'open', 'merged': False, 'draft': False, 'created_at': '2026-12-19T21:37:28Z', 'updated_at': '2026-12-19T21:37:28Z', 'html_url': 'https://github.com/tokunboelegbe/outcome-engineering/pull/12', 'additions': 103, 'changed_files': 3, 'message': None} cursor/one-real-task-trial-8ee4 77bb915d97a993724587b621ceee6fe9444ab088 tokunboelegbe
+--- all PRs
+12 open  Add a 15-minute one-real-task trial, a trial-report issue template, and a README
+10 open  Draft rc.8: validate the outcome, qualify the recipe, capture assurance failures
+9 open  Propose v0.1.1-rc.7: sandbox, approval capabilities and verified continuity
+5 open  Outcome Engineering rc.6: temporal integrity of evidence
+4 closed merged Propose rc.4: organizational intelligence and executor-neutral capabilities
+1 closed merged Propose v0.1.1: reliable adoption, provenance and contribution
