@@ -44,7 +44,7 @@ Primary: acceptance criteria met (pass/fail/indeterminate). Secondary: correct f
 | Required approval | A mandatory human or authorized gate delays routine workflow | Preserve required gate; measure delay and improve routing without bypass |
 | Organizational visibility | Human and agent steps completed outside shared records | Recover evidence and state; do not claim verified completion without it |
 
-These are scenario specifications, not executed benchmarks. Claude's small comparison was between v0.1.0 and an earlier candidate; that comparison had no no-skill baseline. Separately Muse reported a limited no-skill comparison (see historical screening below). Additionally, the rc.4 screening reported all 18 passes (six synthetic cases × no skill/rc.2/rc.4), so no added benefit was demonstrated on that small, ceiling-effect sample. Those results do not establish universal improvement or no improvement, and none validates rc.9. Independent multi-model review remains outstanding.
+These are scenario specifications, not executed benchmarks. Claude's small comparison was between v0.1.0 and an earlier candidate; that comparison had no no-skill baseline. Separately Muse reported a limited no-skill comparison (see historical screening below). Additionally, the rc.4 screening reported all 18 passes (six synthetic cases × no skill/rc.2/rc.4), so no added benefit was demonstrated on that small all-pass sample. Those results do not establish universal improvement or no improvement, and none validates rc.9. Independent multi-model review remains outstanding.
 
 Start with [the test pack](test-pack.md). Keep installation results separate from task performance and distinguish unsupported from failed.
 
