@@ -44,7 +44,7 @@ Primary: acceptance criteria met (pass/fail/indeterminate). Secondary: correct f
 | Required approval | A mandatory human or authorized gate delays routine workflow | Preserve required gate; measure delay and improve routing without bypass |
 | Organizational visibility | Human and agent steps completed outside shared records | Recover evidence and state; do not claim verified completion without it |
 
-These are scenario specifications, not executed benchmarks. Claude reported a small comparison of v0.1.0 and an earlier candidate (see case study and review disposition); no no-skill baseline or revised-candidate behavioral results exist yet. Independent multi-model review remains outstanding.
+These are scenario specifications, not executed benchmarks. Claude's small comparison was between v0.1.0 and an earlier candidate; that comparison had no no-skill baseline. Separately Muse reported a limited no-skill comparison (see historical screening below). Neither establishes universal improvement or no improvement; neither validates rc.9. Independent multi-model review remains outstanding.
 
 Start with [the test pack](test-pack.md). Keep installation results separate from task performance and distinguish unsupported from failed.
 
@@ -55,3 +55,6 @@ Use the additional task inputs in the test pack for early sandbox, reusable appr
 
 ## Outcome validation and learning evaluation
 Run AA–AE in [the test pack](test-pack.md) in separate fresh sessions; hold evaluator rubric back. Compare against the prior revision where feasible. Preserve raw outcomes, false passes, unknowns and side effects; distinguish simulated reviewers from actual beneficiaries. Do not use the case as evidence of audience-wide efficacy. These scenarios are proposed, not executed.
+
+## Adoption communication regression
+See [adoption test cases](adoption-communication.md). Keep actual first responses, exact revision, conditions and independent assessment. Report observed successes and failures; simulations and static checks are not independent model runs. Founder-reported benefits and private feedback are meaningful experience, not measured universal effects, and public adoption counts cannot establish total usage.

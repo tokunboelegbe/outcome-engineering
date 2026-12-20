@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1-rc.9 — show, don't tell (candidate)
+- Carry forward rc.6–8 temporal evidence, target-specific assurance, continuity, sandbox, approval capabilities, goal validation, recipe qualification and incident learning.
+- Practical adoption, contextual first responses, private voluntary feedback, scoped comparative evidence, application library and maintainer pathway; integrate one-task trial and growth receipts proposals.
+- Correct the scope of historical comparisons and retain all disclosed limitations; add adoption communication regression cases. Candidate not independently behaviorally validated.
+
 ## 0.1.1-rc.8 — proposed outcome validation and feedback, not released
 - Build on the consolidated rc.7 candidate without removing prior safeguards.
 - Validate beneficiary goals, distinguish output/proxy/behavior/outcome, qualify experts and tools with matched evidence, and test the combined recipe.

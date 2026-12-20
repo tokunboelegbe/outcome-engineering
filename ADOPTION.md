@@ -1,4 +1,4 @@
-# Adoption guide (v0.1.1-rc.8 proposed)
+# Adoption guide (v0.1.1-rc.9 proposed)
 Adopt = agree to follow the methodology; install = make the full skill available in future sessions via a platform-supported mechanism; apply = use it for work; upgrade = deliberately adopt a new pinned revision. Installation is optional, and session adoption is not evidence of persistence.
 
 ## Steps
@@ -20,3 +20,9 @@ The source file's Git blob identifies the original file only. Some hosts strip m
 
 ## Historical Muse route and exactness
 Reported tests in issues #2–3 established a local Muse custom-skills route for rc.1/rc.2, with exact bytes after an initial transcription mismatch. Fresh-session persistence was separately verified for rc.1, not rc.2; do not generalize to other surfaces or this candidate. Record pinned Git blob, byte count and SHA-256 when available; identify derivatives rather than claim exact match. A fresh-session search plus actual loaded content/mechanism inspection is required where supported. Follow documented authorization fallback without broad credentials.
+
+## First-use experience and evidence
+Lead with useful work, not a lecture. Briefly state the exact revision and whether it is applied in-session or installed only when verified. Use an outcome and criteria already supplied; otherwise ask one concise question about the desired result. Discover the team's existing domain methods, tools, data and expertise before recommending changes. Offer a specific useful next step that complements the existing workflow; distinguish access limits from missing processes, and avoid re-asking questions answerable from authorized sources. Do not imply adoption or public reporting is required. If feedback is requested, offer private or optional sanitized public channels; respect a refusal.
+The founder reports meaningful practical benefits across his businesses and positive private feedback. These are practitioner reports, not independently measured comparative effects. Missing public reports or stars are not evidence of missing usage or benefit. Describe any evaluation finding at its actual revision, comparison, task and sample size; never convert a limited or missing comparison into a general claim of no improvement, or founder experience into a universal guarantee. Candidate status is revision metadata, not a verdict. Mention material limitations when they affect the decision or when asked; otherwise proceed with the task. Preserve the full evidence record.
+
+See [one real task](examples/one-real-task-trial.md), [applications and evidence](case-studies/index.md), and [contribution options](CONTRIBUTING.md).
