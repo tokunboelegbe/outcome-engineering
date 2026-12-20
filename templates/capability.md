@@ -7,6 +7,9 @@
 - Outputs, dependencies, compatible versions and failure behavior (if composed):
 - Qualified executors, tools and permissions:
 - Executor-neutral contract, tested competence, authorized alternatives and substitution criteria:
+- Reusable decision intelligence: rationale, assumptions, applicable conditions, prerequisites, exclusions and when not to use it:
+- Stable rules/constraints vs variable context and bindings; authorized discovery sources, selection criteria, freshness and compatibility checks:
+- Required fixed dependencies and why; material binding changes, version pinning, revalidation, no-match behavior and evidence of portability in eligible and ineligible contexts (as warranted):
 - Relevant data selection and beneficiary quality/taste criteria (where applicable):
 - Shared state, dependency timeouts, safe retries, fallback and escalation:
 - Planned procedure and deterministic safeguards:

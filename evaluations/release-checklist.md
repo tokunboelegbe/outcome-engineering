@@ -35,3 +35,9 @@ Retain ten principles/stages, previous 22 cases, adoption/provenance, risk floor
 
 ## rc.5 experimental testing publication
 Restore original portable safeguards, correct adoption wording, retain previous test inputs and add organizational cases. See rc5-review.md. Maintainer explicitly authorizes merging the testing candidate before full external validation; no claim of demonstrated efficacy or production certification. Later official stable release requires the normal gates. Current changes are an experimental candidate, not a final release tag.
+
+## rc.10 proposed preservation and portability gate
+- VERSION, methodology, skill metadata/body, canonical BODY.txt and current guide labels agree; historical release records remain unchanged.
+- Preserve ten principles and stages, previous tests and established safeguards. Named cross-cutting principle and standalone skill both specify when intelligence applies and when it should not be used, justified fixed dependencies, current authorized resolution, compatible approved versions, evidence and proportionate fallback.
+- Run AI–AP against prior pinned candidate and no skill as feasible; independently review critical false passes, inappropriate reuse, stale/unauthorized bindings, unnecessary abstraction and exact run reconstruction. No behavior or persistence claim without actual evidence.
+- Non-drafter recorded challenge and maintainer approval before merge/release per governance. Candidate changes do not amend official authority or published tags.

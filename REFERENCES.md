@@ -9,6 +9,8 @@ Outcome Engineering integrates existing ideas; it does not claim to invent them.
 - Zana Buçinca, Maja Barbara Malaya and Krzysztof Z. Gajos (2021), To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making: https://doi.org/10.1145/3449287
 - Erik Brynjolfsson, Danielle Li and Lindsey Raymond (2025), Generative AI at Work: https://doi.org/10.1093/qje/qjae044
 
+- David L. Parnas (1972), On the Criteria To Be Used in Decomposing Systems into Modules: https://doi.org/10.1145/361598.361623 — related modular-design foundation for separating changeable implementation decisions; not empirical validation of this organizational extension.
+
 ## Practitioner guidance
 - Anthropic, Building Effective Agents: https://www.anthropic.com/research/building-effective-agents
 - OpenAI, A Practical Guide to Building AI Agents: https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/

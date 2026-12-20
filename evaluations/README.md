@@ -61,3 +61,6 @@ Run AA–AE in [the test pack](test-pack.md) in separate fresh sessions; hold ev
 
 ## Adoption communication regression
 See [adoption test cases](adoption-communication.md). Keep actual first responses, exact revision, conditions and independent assessment. Report observed successes and failures; simulations and static checks are not independent model runs. Founder-reported benefits and private feedback are meaningful experience, not measured universal effects, and public adoption counts cannot establish total usage.
+
+## Portable intelligence and dynamic binding evaluation
+Run AI–AP in [the test pack](test-pack.md) using fresh sessions, matched inputs/permissions/budget, the pinned prior candidate and no-skill baseline where feasible. Hold back expected answers and use an independent non-drafter evaluator. Measure outcome correctness, appropriate reuse/non-use, selection and applicability accuracy, unauthorized or incompatible substitutions, stale binding reliance, traceability and overhead. Critical permission/mandatory-dependency violations fail regardless of aggregate score. Compare across materially different eligible contexts and report negative results and limits. These are proposed scenarios, not run results; rc.10 behavioral validation and independent challenge remain outstanding.

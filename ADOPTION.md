@@ -1,4 +1,4 @@
-# Adoption guide (v0.1.1-rc.9 proposed)
+# Adoption guide (v0.1.1-rc.10 proposed)
 Adopt = agree to follow the methodology; install = make the full skill available in future sessions via a platform-supported mechanism; apply = use it for work; upgrade = deliberately adopt a new pinned revision. Installation is optional, and session adoption is not evidence of persistence.
 
 ## Steps
@@ -8,6 +8,9 @@ Adopt = agree to follow the methodology; install = make the full skill available
 4. Verify persistence using a fresh session and actual configured instructions or the loaded skill artifact. Compare exact file bytes when preserved, or use the body verification procedure below if the host rewrites frontmatter. Identify the loading mechanism. A remembered version or quoted line alone is not proof of installation. If the configuration cannot be inspected, record persistence as unverified.
 5. Apply proportionality: low (small, reversible, low impact), moderate (meaningful cost, uncertainty or recurrence), high (material financial/legal/security/safety/privacy impact or irreversible action). Organization-defined risk floors are mandatory; agents may raise but never lower them. Higher-risk factors override lower-risk ones; required domain checks cannot be skipped. Low: quick outcome check; moderate: explicit criteria and source checks; high: authority, independent or authoritative verification, recovery and escalation.
 6. Record consequential runs. Review upgrades deliberately; retain previous versions for comparisons.
+
+## Portable local intelligence
+When adapting the method to your organization, keep reusable outcome rules, rationale and applicability separate from local resource mappings. Resolve authorized role/tool/capability bindings from current sources, preserve mandated dependencies, pin selected versions for consequential execution and test eligible substitutions. A local derivative is still distinct from the official pinned skill; dynamic operational bindings do not authorize automatic framework upgrades. See [example](examples/portable-intelligence.md).
 
 ## Copyable session instruction
 Read and apply the full Outcome Engineering skill and methodology from [chosen tag or commit]. Record the exact revision and how you received it. Apply proportionately; disclose missing verification, persistence or metadata. Do not claim installation without evidence. Preserve authorized improvement proposals using the portable template.

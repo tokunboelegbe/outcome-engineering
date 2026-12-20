@@ -18,6 +18,8 @@ Use the AI and tools you already have. [Try a task in about 15 minutes](examples
 ## Apply it across your organization
 Start with a valuable recurring business outcome, not a tool or an individual task. Map the capabilities that produce it, connect them through shared records, establish quality criteria and compare how qualified humans, agents and software perform. Make progress and failures visible to authorized participants. Improve the system from verified results; expand autonomy only when evidence and safeguards support it. The same ten-stage lifecycle applies.
 
+Keep intelligence portable: define the outcome, rules, rationale and when they apply separately from people, tools, models and implementation versions. Resolve current qualified resources within approved constraints; keep fixed dependencies when genuinely required. [See the practical example](examples/portable-intelligence.md).
+
 Consequential specifications and decisions distinguish verified claims from assumptions and retain dated evidence, validity and decision-time knowledge. See the [claim record](templates/claim.md).
 
 ## Start here
@@ -27,7 +29,7 @@ Consequential specifications and decisions distinguish verified claims from assu
 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack.md).
 5. Record consequential runs using [traceability](TRACEABILITY.md), and propose improvements through [contributions](CONTRIBUTING.md) using the [portable proposal](templates/proposal.md).
 
-The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. Version note: v0.1.1-rc.9 is a public candidate, not the official stable release or a certification. [Evaluation records and limitations](evaluations/README.md) distinguish reported practical benefits from comparative findings. No automated telemetry is included.
+The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. Version note: v0.1.1-rc.10 is a public candidate, not the official stable release or a certification. [Evaluation records and limitations](evaluations/README.md) distinguish reported practical benefits from comparative findings. No automated telemetry is included.
 
 [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
 

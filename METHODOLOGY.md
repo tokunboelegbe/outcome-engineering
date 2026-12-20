@@ -1,6 +1,6 @@
 # Outcome Engineering: An Open Methodology for Building AI-Native Organizations
 Tokunbo Elegbe — founding author and maintainer
-Version 0.1.1-rc.9 (proposed) | December 2026 | Public release candidate
+Version 0.1.1-rc.10 (proposed) | December 2026 | Public release candidate
 
 ## Abstract
 AI adoption alone does not make an organization effective. Outcome Engineering proposes a shared operating methodology for humans and AI agents: understand objectives, discover existing knowledge, plan, execute, verify, turn valuable recurring work into reusable capabilities, challenge those capabilities, deploy safely and improve from production evidence. The goal is repeatable outcomes, not maximum automation. The synthesis draws on quality management, organizational learning, software engineering, empirical AI research and practitioner experience. The founding practitioner reports meaningful practical benefits across multiple businesses and positive private feedback. The extent of comparative benefit across domains remains an empirical question. See the application evidence and scoped evaluation records.
@@ -13,24 +13,39 @@ A completed task can fail its purpose. Agents and people may lack context, reinv
 2. Discovery before invention: seek existing procedures, tools and the best available authority.
 3. Planning before execution: choose methods, resources, evidence and failure handling.
 4. Evidence before reliance and acceptance: establish support for consequential claims and verify outcomes rather than activity, confidence or agreement.
-5. Capability over repetition: retain proven methods when reuse is worthwhile.
+5. Capability over repetition: retain proven methods when reuse is worthwhile; preserve portable decision intelligence with explicit applicability and justified implementation bindings.
 6. Governance before autonomy: enforce permissions and deterministic rules in software; allow judgment within boundaries.
 7. Testing before production: experiment safely in isolation; challenge both executors and reviewers before release.
 8. Traceability before diagnosis: identify the versions, evidence and actions that produced results.
 9. Learning beyond correction: address root causes and validate improvements.
 10. Simplicity before complexity: stop when further effort has insufficient value.
 
+## Portable intelligence before implementation (cross-cutting principle)
+
+Define reusable intelligence independently of incidental implementations, and make its applicability explicit. Intelligence is not merely a procedure or a list of facts: it includes the purpose, rationale, decision rules, assumptions, evidence, conditions for use, conditions for non-use, and outcome checks. Precision belongs in the contract and constraints, not in accidental dependencies. This principle extends capability over repetition, discovery before invention, governance before autonomy and simplicity before complexity; it applies throughout the existing ten stages.
+
+Separate three layers:
+- **Reusable contract:** beneficiary, intended outcome, decision logic and rationale, required inputs/outputs, acceptance criteria, constraints, applicability and exclusions, permission and escalation rules.
+- **Context and knowledge:** current environment, applicable jurisdiction or domain, authoritative source, role/ownership mapping, policies, available qualified capabilities, validity and uncertainty. Retain evidence and provenance; do not turn a context-specific observation into a universal rule.
+- **Implementation binding:** actual person, endpoint, model, service, workflow, data source or compatible version selected for a particular execution. Resolve from authorized sources or configuration, record the exact selection and rationale where consequential, and pin it for reproducibility. Re-resolve when a dependency, approval, context or material assumption changes; revalidate before switching, including during a run. Prefer the current approved compatible version, not the newest version indiscriminately.
+
+Before reuse, ask: What outcome does this intelligence support? Why does it work? What assumptions and prerequisites must hold here? What evidence shows it applies? What would make it unsafe, unnecessary or unsuitable? If irrelevant or a simpler existing approach suffices, do not invoke it. If material applicability, authority or compatibility is unknown, verify, abstain, or escalate rather than guess. Do not invent a role, policy, source, integration or capability merely because it would be convenient.
+
+Bind as late as practical, but not later than needed for planning, safety, consent and verification. Keep explicit named dependencies when the outcome, law, contractual mandate, user choice, data residency, security, reproducibility or other verified requirement genuinely fixes them; record the reason and a review trigger where useful. Do not abstract away concrete facts, authorized recipients, mandated signatories, exact versions needed for an audit, or domain-specific rules. Never substitute a mandatory control or broaden permissions. If there is no approved, competent equivalent, stop or escalate. A named tool may be the simplest correct implementation of a one-off task; do not build a registry or generalized interface without a demonstrated need.
+
+Portability is a tested property, not a claim based on generic wording. For valuable reusable intelligence, challenge changed people/tools/models, incompatible versions, stale mappings, absent authorized alternatives, context changes that invalidate a rule, mandatory named dependencies, and unnecessary abstraction. Test the same outcome and safeguards against at least one materially different eligible context where practical. Record which contexts passed and which did not; do not claim universal transfer. Keep historical bindings and exact evidence intact, even when future executions resolve differently. See [the worked example](examples/portable-intelligence.md) and [capability template](templates/capability.md).
+
 ## Lifecycle
 | Stage | Action and exit condition |
 |---|---|
 | Understand | Identify why the work exists, intended use, beneficiary, outcome and constraints. Resolve consequential uncertainty. |
-| Discover | Locate approved methods, existing capabilities, sources and qualified experts. Establish authority and evidence limitations. |
-| Plan | Specify approach, acceptance criteria, risks, permission boundaries, verification, resources and recovery. Scale detail to risk. |
+| Discover | Locate approved methods, existing capabilities, sources and qualified experts. Check applicability, exclusions, authority, freshness and evidence limitations. |
+| Plan | Specify approach, acceptance criteria, risks, permission boundaries, verification, resources and recovery. Resolve necessary bindings; record consequential selections. Scale detail to risk. |
 | Execute | Perform authorized work, manually when useful for discovery. Capture material decisions and results. |
 | Verify | Check against acceptance criteria and authoritative evidence. For consequential work, use independent execution or checks as appropriate. Escalate unresolved discrepancies; label unverified results. |
 | Evaluate | Assess recurrence, value, risk, variability, maintenance cost and alternatives. Decide whether to reuse, improve, systemize or stop. |
-| Systemize | Encode proven knowledge in the simplest suitable guide, SOP, skill, automation or software. Define stable rules, variable inputs and ownership. |
-| Challenge | Test in isolated environments with synthetic or authorized data, edge cases, known errors, correlated failures and permission violations. Distinguish simulations, integration tests and intended-target evidence. Record results and unresolved risks. |
+| Systemize | Encode proven knowledge in the simplest suitable guide, SOP, skill, automation or software. Define stable rules, applicability, variable inputs, dynamic resolution and ownership. |
+| Challenge | Test in isolated environments with synthetic or authorized data, edge cases, known errors, correlated failures, context changes, invalid substitutions and permission violations. Distinguish simulations, integration tests and intended-target evidence. Record results and unresolved risks. |
 | Deploy | Obtain authorization, set release gates, monitor and establish rollback or recovery. Start with limited exposure where warranted. |
 | Improve | Compare production outcomes with targets and baseline; investigate causes, test changes, approve and version improvements; monitor recurrence. |
 
