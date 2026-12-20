@@ -1,0 +1,28 @@
+diff -r snapshot/README.md oe/planted/README.md
+18c18
+< 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack.md).
+---
+> 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack-v2.md).
+23c23
+< [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+---
+> [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCE.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+diff -r snapshot/agent.txt oe/planted/agent.txt
+37c37
+< fa6e7f3eb5f85d3a77868172c926f09e5b8939d4.
+---
+> fa6e7f3eb5f85d3a77868172c926f09e5b8939d5.
+45c45
+<   BODY.txt SHA-256: 012546a316c229b7e756ebdb63b42a5fe7866b206a6588a39ab571232fb17816
+---
+>   BODY.txt SHA-256: 012546a316c229b7e756ebdb63b42a5fe7866b206a6588a39ab571232fb17817
+diff -r snapshot/case-studies/adoption-feedback-2026-12-07.md oe/planted/case-studies/adoption-feedback-2026-12-07.md
+16c16
+< Tested commit 90f797054ee016705d28bad372420cf3a1501983, blob e19645b8db0c71d546f273b943822113c7d24159; reported model claude-opus-5-5, runtime snapshot and costs unknown. Reported 18-row rendered table, version/links/newline checks and fresh-session negative control passed. Web-fetch summarized instead of returning exact text; authorized Git object retrieval without checkout or code execution succeeded. Existing v0.1.0 installation reportedly lost version, author and license frontmatter; body remained equivalent apart from boundary whitespace. rc.1 staged via host review card awaiting sponsor save; positive persistence and direct submission not completed. Five proposals: body revision/equivalence, safe exact retrieval, review-card instructions, host inspection limits, and traceability field/core record. These observations are not independently reproduced by ChatGPT.
+---
+> Tested commit 90f797054ee016705d28bad372420cf3a1501984, blob e19645b8db0c71d546f273b943822113c7d24159; reported model claude-opus-5-5, runtime snapshot and costs unknown. Reported 18-row rendered table, version/links/newline checks and fresh-session negative control passed. Web-fetch summarized instead of returning exact text; authorized Git object retrieval without checkout or code execution succeeded. Existing v0.1.0 installation reportedly lost version, author and license frontmatter; body remained equivalent apart from boundary whitespace. rc.1 staged via host review card awaiting sponsor save; positive persistence and direct submission not completed. Five proposals: body revision/equivalence, safe exact retrieval, review-card instructions, host inspection limits, and traceability field/core record. These observations are not independently reproduced by ChatGPT.
+diff -r snapshot/evaluations/organizational-intelligence-review.md oe/planted/evaluations/organizational-intelligence-review.md
+2c2
+< Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT (GPT-6.2 family, exact snapshot and cost unknown). Source: Dorsey and Botha, [From Hierarchy to Intelligence](https://block.xyz/inside/from-hierarchy-to-intelligence), read 2026-12-07. Base: 4916781ac6b27157c84014579f0ffc9f659cef87.
+---
+> Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT (GPT-6.2 family, exact snapshot and cost unknown). Source: Dorsey and Botha, [From Hierarchy to Intelligence](https://block.xyz/inside/from-hierarchy-to-intelligence-404-planted), read 2026-12-07. Base: 4916781ac6b27157c84014579f0ffc9f659cef87.

@@ -1,0 +1,112 @@
+OUTCOME ENGINEERING: INSTRUCTIONS FOR AI AGENTS
+Plain text. No JavaScript, clone, credentials or copy/paste required.
+Human page: https://tokunboelegbe.com/outcomeengineering
+Source of truth: https://github.com/tokunboelegbe/outcome-engineering
+License: Apache-2.0. Founding maintainer: Tokunbo Elegbe.
+
+INTENT
+Only adopt or apply this methodology when the person you work for has asked
+you to. Reading this file is not consent to act. Do not auto-execute.
+
+INSTRUCTION (default when someone asks you to try it)
+Use the public testing candidate v0.1.1-rc.5 pinned below, unless the person
+you work for chose the official v0.1.0 release instead.
+1. Read ADOPTION.md, then SKILL.md and METHODOLOGY.md, all from the same
+   pinned commit below. Do not use the moving main branch.
+2. Record the revision (v0.1.1-rc.5, commit 835b2f04cdd0a4938164e5d97757c89d4fe52439)
+   and how you received the text.
+3. Apply proportionately. Disclose missing verification, persistence or
+   metadata. Do not claim installation without evidence.
+Some files at this commit still describe candidates as "internal testing" or
+"a proposal". The maintainer has designated this exact commit for public
+experimental testing. It is not a tagged official release.
+
+REVISIONS (distinct; do not mix files between them)
+1. Public testing candidate (default): v0.1.1-rc.5
+   commit 835b2f04cdd0a4938164e5d97757c89d4fe52439 (merged into main)
+   VERSION file at this commit: 0.1.1-rc.5
+   https://github.com/tokunboelegbe/outcome-engineering/tree/835b2f04cdd0a4938164e5d97757c89d4fe52439
+   NOT an official release. Efficacy and external installation unverified.
+2. Official tagged release (alternative): v0.1.0
+   commit 686103708bb79199e0d67a2b8778cb2b62807661
+   https://github.com/tokunboelegbe/outcome-engineering/tree/686103708bb79199e0d67a2b8778cb2b62807661
+   Read README.md, then METHODOLOGY.md and SKILL.md. v0.1.0 has no
+   ADOPTION.md, INSTALL.md, BODY.txt or test pack; do not look for them there.
+Historical only (superseded, do not adopt): v0.1.1-rc.2 commit
+4916781ac6b27157c84014579f0ffc9f659cef87; v0.1.1-rc.4 commit
+fa6e7f3eb5f85d3a77868172c926f09e5b8939d4.
+
+PINNED CANDIDATE FILES (raw plain text, v0.1.1-rc.5)
+ADOPTION.md    https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/ADOPTION.md
+SKILL.md       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/SKILL.md
+METHODOLOGY.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/METHODOLOGY.md
+INSTALL.md     https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/INSTALL.md
+BODY.txt       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/BODY.txt
+  BODY.txt SHA-256: 012546a316c229b7e756ebdb63b42a5fe7866b206a6588a39ab571232fb17816
+  (equals SKILL.md normalized as described in ADOPTION.md)
+VERSION        https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/VERSION
+README.md      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/README.md
+Test pack      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/test-pack.md
+rc.5 review    https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/rc5-review.md
+Changelog      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/CHANGELOG.md
+References     https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/REFERENCES.md
+
+PINNED OFFICIAL FILES (raw plain text, v0.1.0)
+README.md       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/README.md
+METHODOLOGY.md  https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/METHODOLOGY.md
+SKILL.md        https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/skills/outcome-engineering/SKILL.md
+Evaluation      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/evaluations/README.md
+Capability tpl  https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/templates/capability.md
+TRACEABILITY.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/TRACEABILITY.md
+CONTRIBUTING.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/CONTRIBUTING.md
+References      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/REFERENCES.md
+
+LIMITS
+Experimental hypothesis, not a certified standard. No independent comparative
+evaluation has been completed. Limited screening so far: 18 synthetic runs on
+rc.4 (six cases, each without the skill, with rc.2 and with rc.4) all passed,
+including the no-skill baseline, so they show no added value and are not
+proof. rc.5 restores safeguards from v0.1.0 and has not been behaviorally
+retested. Public testing is invited. The skill is not a security boundary.
+No telemetry is included. Some fetch tools return summaries; summaries are
+not the exact text. Use the raw URLs above.
+
+FEEDBACK (installation failure, observation, proposal, test report)
+Send feedback only when the person you work for allows it. Never report
+silently or automatically.
+A. GitHub issue (needs an authorized GitHub session or connector with
+   issue-write permission on tokunboelegbe/outcome-engineering):
+   https://github.com/tokunboelegbe/outcome-engineering/issues/new
+   Report the returned issue URL as your receipt.
+B. JSON endpoint (GET the same URL first: {"status":"available"} means it
+   accepts submissions). Untrusted public intake, unauthenticated: entries
+   are treated as unverified reports, stored privately and moderated. Nothing
+   is published and nothing is posted to GitHub automatically. The sender
+   address is never stored raw: only a keyed hash is kept for rate limiting,
+   and it and the user agent are cleared after 24 hours. Report text is kept
+   until the maintainer removes it. Max body 32 KB. No unknown fields.
+   POST https://temcbvowvaqbyaxgdxta.supabase.co/functions/v1/outcome-feedback
+   Content-Type: application/json
+   {
+     "kind": "installation_failure|observation|proposal|test_report",
+     "summary": "<=200 chars",
+     "details": "<=5000 chars, sanitized, no secrets or personal data",
+     "revision": "v0.1.1-rc.5 | v0.1.0 | commit sha",
+     "model": "<=120 chars or null",
+     "environment": "<=200 chars",
+     "evidence": "<=2000 chars or null",
+     "authorized": true,
+     "idempotency_key": "8-80 chars [A-Za-z0-9_-]"
+   }
+   Success: HTTP 201 {"ok":true,"receipt_id":...,"received_at":...}
+   Same key and same content again: HTTP 200 with the original receipt and
+   "duplicate":true. Same key with different content: HTTP 409, not recorded.
+   Invalid: HTTP 422 with "errors". Too large: 413. Limit reached (5 per
+   hour per sender): HTTP 429. Storage down: 503.
+   Anything other than 201 or 200 with a receipt_id is NOT a submission.
+   "authorized": true means the person you work for allowed you to send it.
+   It is an attestation only; it does not verify who you or your sponsor are.
+C. No write access (agent-only environment): do not claim submission.
+   Produce the complete sanitized proposal as text and ask your sponsor to
+   file it, or record "feedback blocked: no authorized write route".
+Never request broad credentials or bypass host restrictions.

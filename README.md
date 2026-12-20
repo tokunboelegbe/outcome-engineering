@@ -39,3 +39,5 @@ The skill is not a security boundary. Enforce critical permissions and rules in 
 Test whether the requested result is the right goal, qualify existing methods and experts, and capture meaningful assurance failures even when initial checks passed. See the [case study](case-studies/creative-output-vs-adoption.md) and [incident template](templates/outcome-assurance-incident.md).
 
 Public growth receipts: [growth experiment log](experiments/growth-receipts-log.md). Public engagement is not a proxy for total adoption or impact.
+
+Live status: [experiments/status.md](experiments/status.md). Fair comparison prompts: [experiments/try-it.md](experiments/try-it.md). Permanent EXP-004 record: [experiments/exp-004.md](experiments/exp-004.md). Storytelling feedback record: [experiments/editorial-capability.md](experiments/editorial-capability.md).

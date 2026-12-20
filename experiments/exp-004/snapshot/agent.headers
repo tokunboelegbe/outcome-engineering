@@ -1,0 +1,13 @@
+HTTP/2 200 
+date: Sat, 19 Dec 2026 21:40:29 GMT
+content-type: text/plain; charset=utf-8
+content-length: 8026
+etag: "542e039d74e342fd083955fe9326b340"
+strict-transport-security: max-age=31536000; includeSubDomains
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-deployment-id: psr2.7622b37c-77ce-5ff4-8cf2-6ddf59620178.1798321229.73qTVJXmjRrFApao0DU3sntfQ0GdL8pwGRqz6Oo05kg
+set-cookie: __cf_bm=w9jkPLqUa8QO64Lyag1V1wVLGF1VxtK5l2OiGRxXzK0-1797716429.7599072-1.0.1.1-iW7SZxxhPgWg7SoTJRUVB.jdtefSbtESxtIUmfWtmsGG5vp7NyA69iBaKVFzqj0XpUB_gZEFieBywbk04JxO7GK0Ofv9.W2wpYGyuMhiwaX.uspvJM144ASDh95m6QN2; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=tokunboelegbe.com; Expires=Sat, 19 Dec 2026 22:10:29 GMT
+server: cloudflare
+cf-ray: a6c990e5ffcd316d-IAD
+

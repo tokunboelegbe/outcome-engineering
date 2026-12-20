@@ -1,0 +1,200 @@
+== C1/C8 external + website links: 75 unique URLs
+OK            200 http://www.apache.org/licenses/  <- LICENSE:3  (final https://www.apache.org/licenses/)
+OK            200 http://www.apache.org/licenses/LICENSE-2.0  <- LICENSE:195  (final https://www.apache.org/licenses/LICENSE-2.0)
+OK            200 https://agentskills.io/  <- REFERENCES.md:24  (final https://agentskills.io/home)
+OK            200 https://ai.engineer/talks/eBUyTS7SzV4-every-company-should-have-brain  <- REFERENCES.md:18
+OK            200 https://block.xyz/inside/from-hierarchy-to-intelligence  <- REFERENCES.md:20, evaluations/organizational-intelligence-review.md:2
+INDETERMINATE 403 https://blog.tokunboelegbe.com  <- [site]/app.js
+FAIL          404 https://c--706679a7-188d-4ca0-8de9-bd53ec21dc66-prod.lovable.cloud  <- [site]/app.js
+OK            200 https://c--706679a7-188d-4ca0-8de9-bd53ec21dc66-prod.lovable.cloud/functions/v1/outcome-feedback  <- [site]/app.js
+OK            200 https://c--706679a7-188d-4ca0-8de9-bd53ec21dc66-prod.lovable.cloud/functions/v1/outcome-metrics  <- [site]/app.js
+OK            200 https://crm.tokunboelegbe.com/js/form_embed.js  <- [site]/oe.html:69
+OK            200 https://crm.tokunboelegbe.com/widget/form/NxsE3SnwFW9mPTlEVkrg  <- [site]/app.js
+INDETERMINATE 403 https://doi.org/10.1093/qje/qjae044  <- REFERENCES.md:10
+OK            202 https://doi.org/10.1109/TSE.1986.6312924  <- REFERENCES.md:7  (final https://ieeexplore.ieee.org/document/6312924/)
+INDETERMINATE 403 https://doi.org/10.1136/amiajnl-2011-000089  <- REFERENCES.md:8
+INDETERMINATE 403 https://doi.org/10.1145/3449287  <- REFERENCES.md:9
+OK            200 https://facebook.com/p/Tokunbo-Elegbe-15204176/  <- [site]/app.js  (final https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fp%2FTokunbo-Elegbe-15204176%2F)
+OK            200 https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md  <- INSTALL.md:8
+OK            200 https://github.com/orgs/supabase/discussions/37217  <- [site]/app.js
+OK            200 https://github.com/tokunboelegbe/outcome-engineering  <- [site]/agent.txt:4, [site]/app.js
+OK            200 https://github.com/tokunboelegbe/outcome-engineering/issues/new  <- INSTALL.md:19, [site]/agent.txt:79  (final https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Ftokunboelegbe%2Foutcome-engineering%2Fissues%2Fnew)
+OK            200 https://github.com/tokunboelegbe/outcome-engineering/releases/tag/v0.1.0  <- CHANGELOG.md:21
+OK            200 https://github.com/tokunboelegbe/outcome-engineering/rules/28923080  <- CHANGELOG.md:21
+OK            200 https://github.com/tokunboelegbe/outcome-engineering/tree/686103708bb79199e0d67a2b8778cb2b62807661  <- [site]/agent.txt:32
+OK            200 https://github.com/tokunboelegbe/outcome-engineering/tree/835b2f04cdd0a4938164e5d97757c89d4fe52439  <- [site]/agent.txt:28
+OK            200 https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/08-skills.md  <- INSTALL.md:10
+OK            200 https://global.toyota/en/company/vision-and-philosophy/production-system/  <- REFERENCES.md:5
+OK            200 https://hbr.org/1977/09/double-loop-learning-in-organizations  <- REFERENCES.md:6
+OK            200 https://help.openai.com/en/articles/10169521-projects-in-chatgpt  <- INSTALL.md:9
+OK            200 https://instagram.com/tokunboelegbe  <- [site]/app.js  (final https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Ftokunboelegbe&is_from_rle)
+OK            200 https://linkedin.com/in/tokunboelegbe  <- [site]/app.js
+INDETERMINATE 403 https://lovable.dev  <- [site]/app.js
+OK            200 https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/  <- REFERENCES.md:14
+OK            200 https://opentelemetry.io/  <- REFERENCES.md:25
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/CONTRIBUTING.md  <- [site]/agent.txt:61
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/METHODOLOGY.md  <- [site]/agent.txt:56
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/README.md  <- [site]/agent.txt:55
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/REFERENCES.md  <- [site]/agent.txt:62
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/TRACEABILITY.md  <- [site]/agent.txt:60
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/evaluations/README.md  <- [site]/agent.txt:58
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/skills/outcome-engineering/SKILL.md  <- [site]/agent.txt:57
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/templates/capability.md  <- [site]/agent.txt:59
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/ADOPTION.md  <- [site]/agent.txt:40
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/CHANGELOG.md  <- [site]/agent.txt:51
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/INSTALL.md  <- [site]/agent.txt:43
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/METHODOLOGY.md  <- [site]/agent.txt:42
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/README.md  <- [site]/agent.txt:48
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/REFERENCES.md  <- [site]/agent.txt:52
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/VERSION  <- [site]/agent.txt:47
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/rc5-review.md  <- [site]/agent.txt:50
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/test-pack.md  <- [site]/agent.txt:49
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/BODY.txt  <- [site]/agent.txt:44
+OK            200 https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/SKILL.md  <- [site]/agent.txt:41
+OK            200 https://semver.org/  <- REFERENCES.md:27
+OK            200 https://support.claude.com/en/articles/12512180-use-skills-in-claude  <- INSTALL.md:6
+INDETERMINATE 429 https://support.google.com/gemini/answer/15146780  <- INSTALL.md:7
+OK            200 https://temcbvowvaqbyaxgdxta.supabase.co/functions/v1/outcome-feedback  <- [site]/agent.txt:88
+OK            200 https://tokunboelegbe.com  <- [site]/app.js
+OK            200 https://tokunboelegbe.com/__l5e/events.1aaeb38f4bee2c20.js  <- [site]/oe.html:64
+OK            200 https://tokunboelegbe.com/assets/index-BY1UPhUy.js  <- [site]/oe.html:62
+OK            200 https://tokunboelegbe.com/assets/index-D9n4ZvMO.css  <- [site]/oe.html:63
+OK            200 https://tokunboelegbe.com/favicon.png  <- [site]/oe.html:9
+OK            200 https://tokunboelegbe.com/outcomeengineering  <- [site]/agent.txt:3, [site]/app.js
+OK            200 https://tokunboelegbe.com/outcomeengineering/agent.txt  <- INSTALL.md:13, [site]/app.js, [site]/oe.html:10, [site]/oe.html:68
+OK            200 https://tokunboelegbe.com/v40/extended  <- [site]/app.js
+INDETERMINATE 403 https://tokunboelegbe.medium.com  <- [site]/app.js
+OK            200 https://twitter.com/toaborr  <- [site]/app.js  (final https://x.com/toaborr)
+OK            200 https://widgets.leadconnectorhq.com/loader.js  <- [site]/oe.html:70
+OK            200 https://www.anthropic.com/research/building-effective-agents  <- REFERENCES.md:13
+OK            200 https://www.apache.org/foundation/how-it-works.html  <- REFERENCES.md:26  (final https://www.apache.org/foundation/how-it-works/)
+OK            200 https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX  <- [site]/oe.html:74
+OK            200 https://www.nist.gov/itl/ai-risk-management-framework  <- REFERENCES.md:23
+OK            200 https://www.ycombinator.com/library/OX-how-to-build-a-company-with-ai-from-the-ground-up  <- REFERENCES.md:15
+OK            200 https://www.youtube.com/watch?v=B246K_G7mHU  <- REFERENCES.md:17
+OK            200 https://www.youtube.com/watch?v=X_JsIHUfUjc  <- REFERENCES.md:16
+OK            200 https://x.com/tokunboelegbe  <- [site]/app.js
+== soft-404 / content check on 200 pages
+NEEDS-RENDER-CHECK https://twitter.com/toaborr title='X'
+NEEDS-RENDER-CHECK https://x.com/tokunboelegbe title='X'
+== C2 repo-relative markdown links
+OK README.md:16 -> skills/outcome-engineering/SKILL.md
+OK README.md:16 -> ADOPTION.md
+OK README.md:17 -> templates/capability.md
+OK README.md:18 -> evaluations/README.md
+OK README.md:18 -> evaluations/test-pack.md
+OK README.md:19 -> TRACEABILITY.md
+OK README.md:19 -> CONTRIBUTING.md
+OK README.md:19 -> templates/proposal.md
+OK README.md:23 -> INSTALL.md
+OK README.md:23 -> BACKLOG.md
+OK README.md:23 -> REFERENCES.md
+OK README.md:23 -> GOVERNANCE.md
+OK README.md:23 -> CHANGELOG.md
+OK README.md:23 -> LICENSE
+OK TRACEABILITY.md:30 -> templates/run-core.json
+OK evaluations/README.md:49 -> test-pack.md
+relative links checked: 16
+== C3 anchors
+anchors checked: 0
+== C4 commit / object ids
+COMMIT CHANGELOG.md:21 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: The maintainer and ChatGPT checked (not blinded) the active Protect main ruleset (28923080) and the v0.1.0 experimental prerelease; tag points to 686103708bb79199e0d67a2b
+COMMIT case-studies/adoption-feedback-2026-12-07.md:2 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: Status: reported field observations, not controlled evaluation. Contributor: Claude, Anthropic, model label reported by sponsor as claude-opus-5-5; exact runtime snapshot
+COMMIT case-studies/adoption-feedback-2026-12-07.md:16 90f797054ee016705d28bad372420cf3a1501983 -> exists; VERSION=0.1.1-rc.1; SKILL version=0.1.1-rc.1; ctx: Tested commit 90f797054ee016705d28bad372420cf3a1501983, blob e19645b8db0c71d546f273b943822113c7d24159; reported model claude-opus-5-5, runtime snapshot and costs unknown.
+BLOB   case-studies/adoption-feedback-2026-12-07.md:16 e19645b8db0c71d546f273b943822113c7d24159 -> exists (blob); ctx: Tested commit 90f797054ee016705d28bad372420cf3a1501983, blob e19645b8db0c71d546f273b943822113c7d24159; reported model claude-opus-5-5, runtime snapshot and costs unknown.
+COMMIT evaluations/adoption-matrix.md:13 90f7970 -> exists; VERSION=0.1.1-rc.1; SKILL version=0.1.1-rc.1; ctx: Claude: exact text retrieved from Git objects; web-fetch summary rejected; negative persistence control passed; review card staged, sponsor save pending; positive persist
+COMMIT evaluations/claude-review-disposition.md:2 f6d3776 -> exists; VERSION=0.1.1; SKILL version=0.1.1; ctx: Source: sponsor-supplied Claude independent review of PR #1 at f6d3776; model self-reported claude-opus-5-5, exact snapshot unknown. Review is independent of drafting, no
+COMMIT evaluations/executor-neutral-review.md:2 47116b28068fd262ab479445e332928a4a8c991d -> exists; VERSION=0.1.1-rc.3; SKILL version=0.1.1-rc.3; ctx: Base: 47116b28068fd262ab479445e332928a4a8c991d. Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT, exact snapshot and cost unknown. User-reported operational experience mo
+COMMIT evaluations/organizational-intelligence-review.md:2 4916781ac6b27157c84014579f0ffc9f659cef87 -> exists; VERSION=0.1.1-rc.2; SKILL version=0.1.1-rc.2; ctx: Sponsor: Tokunbo Elegbe. Drafting agent: ChatGPT (GPT-6.2 family, exact snapshot and cost unknown). Source: Dorsey and Botha, [From Hierarchy to Intelligence](https://blo
+COMMIT [site]/agent.txt:16 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: 2. Record the revision (v0.1.1-rc.5, commit 835b2f04cdd0a4938164e5d97757c89d4fe52439)
+COMMIT [site]/agent.txt:26 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: commit 835b2f04cdd0a4938164e5d97757c89d4fe52439 (merged into main)
+COMMIT [site]/agent.txt:28 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: https://github.com/tokunboelegbe/outcome-engineering/tree/835b2f04cdd0a4938164e5d97757c89d4fe52439
+COMMIT [site]/agent.txt:31 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: commit 686103708bb79199e0d67a2b8778cb2b62807661
+COMMIT [site]/agent.txt:32 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: https://github.com/tokunboelegbe/outcome-engineering/tree/686103708bb79199e0d67a2b8778cb2b62807661
+COMMIT [site]/agent.txt:36 4916781ac6b27157c84014579f0ffc9f659cef87 -> exists; VERSION=0.1.1-rc.2; SKILL version=0.1.1-rc.2; ctx: 4916781ac6b27157c84014579f0ffc9f659cef87; v0.1.1-rc.4 commit
+COMMIT [site]/agent.txt:37 fa6e7f3eb5f85d3a77868172c926f09e5b8939d4 -> exists; VERSION=0.1.1-rc.4; SKILL version=0.1.1-rc.4; ctx: fa6e7f3eb5f85d3a77868172c926f09e5b8939d4.
+COMMIT [site]/agent.txt:40 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: ADOPTION.md    https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/ADOPTION.md
+COMMIT [site]/agent.txt:41 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: SKILL.md       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/SKILL.md
+COMMIT [site]/agent.txt:42 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: METHODOLOGY.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/METHODOLOGY.md
+COMMIT [site]/agent.txt:43 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: INSTALL.md     https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/INSTALL.md
+COMMIT [site]/agent.txt:44 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: BODY.txt       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/skills/outcome-engineering/BODY.txt
+COMMIT [site]/agent.txt:47 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: VERSION        https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/VERSION
+COMMIT [site]/agent.txt:48 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: README.md      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/README.md
+COMMIT [site]/agent.txt:49 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: Test pack      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/test-pack.md
+COMMIT [site]/agent.txt:50 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: rc.5 review    https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/evaluations/rc5-review.md
+COMMIT [site]/agent.txt:51 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: Changelog      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/CHANGELOG.md
+COMMIT [site]/agent.txt:52 835b2f04cdd0a4938164e5d97757c89d4fe52439 -> exists; VERSION=0.1.1-rc.5; SKILL version=0.1.1-rc.5; ctx: References     https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/835b2f04cdd0a4938164e5d97757c89d4fe52439/REFERENCES.md
+COMMIT [site]/agent.txt:55 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: README.md       https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/README.md
+COMMIT [site]/agent.txt:56 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: METHODOLOGY.md  https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/METHODOLOGY.md
+COMMIT [site]/agent.txt:57 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: SKILL.md        https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/skills/outcome-engineering/SKILL.md
+COMMIT [site]/agent.txt:58 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: Evaluation      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/evaluations/README.md
+COMMIT [site]/agent.txt:59 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: Capability tpl  https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/templates/capability.md
+COMMIT [site]/agent.txt:60 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: TRACEABILITY.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/TRACEABILITY.md
+COMMIT [site]/agent.txt:61 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: CONTRIBUTING.md https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/CONTRIBUTING.md
+COMMIT [site]/agent.txt:62 686103708bb79199e0d67a2b8778cb2b62807661 -> exists; VERSION=0.1.0; SKILL version=0.1.0; ctx: References      https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/REFERENCES.md
+== C5 tags and releases
+686103708bb79199e0d67a2b8778cb2b62807661	refs/tags/v0.1.0
+835b2f04cdd0a4938164e5d97757c89d4fe52439	refs/tags/v0.1.1-rc.5
+RELEASE v0.1.1-rc.5 prerelease=True published=2026-12-08T19:42:54Z https://github.com/tokunboelegbe/outcome-engineering/releases/tag/v0.1.1-rc.5
+RELEASE v0.1.0 prerelease=True published=2026-12-07T09:38:24Z https://github.com/tokunboelegbe/outcome-engineering/releases/tag/v0.1.0
+== C6 pinned raw file URLs
+bundle 40-hex constants: {'Cs': '835b2f04cdd0a4938164e5d97757c89d4fe52439', 'Am': '686103708bb79199e0d67a2b8778cb2b62807661'}
+bundle file list: ['README.md', 'METHODOLOGY.md', 'skills/outcome-engineering/SKILL.md', 'evaluations/README.md', 'REFERENCES.md']
+OK [site]/agent.txt:40 835b2f0/ADOPTION.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:41 835b2f0/skills/outcome-engineering/SKILL.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:42 835b2f0/METHODOLOGY.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:43 835b2f0/INSTALL.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:44 835b2f0/skills/outcome-engineering/BODY.txt HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:47 835b2f0/VERSION HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:48 835b2f0/README.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:49 835b2f0/evaluations/test-pack.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:50 835b2f0/evaluations/rc5-review.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:51 835b2f0/CHANGELOG.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:52 835b2f0/REFERENCES.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:55 6861037/README.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:56 6861037/METHODOLOGY.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:57 6861037/skills/outcome-engineering/SKILL.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:58 6861037/evaluations/README.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:59 6861037/templates/capability.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:60 6861037/TRACEABILITY.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:61 6861037/CONTRIBUTING.md HTTP 200 bytes_match_git=True
+OK [site]/agent.txt:62 6861037/REFERENCES.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 6861037/README.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 835b2f0/README.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 6861037/METHODOLOGY.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 835b2f0/METHODOLOGY.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 6861037/skills/outcome-engineering/SKILL.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 835b2f0/skills/outcome-engineering/SKILL.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 6861037/evaluations/README.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 835b2f0/evaluations/README.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 6861037/REFERENCES.md HTTP 200 bytes_match_git=True
+OK [site]/app.js:0 835b2f0/REFERENCES.md HTTP 200 bytes_match_git=True
+== C7 BODY.txt hash and normalization
+sha256(BODY.txt)=012546a316c229b7e756ebdb63b42a5fe7866b206a6588a39ab571232fb17816
+claimed on agent.txt=012546a316c229b7e756ebdb63b42a5fe7866b206a6588a39ab571232fb17816
+BODY.txt == normalized SKILL.md: True
+== C9 prose file references (repo docs at 835b2f0)
+prose references scanned; missing: 0
+== C10 version/status statements
+ADOPTION.md:5: 1. Select a published release tag, or an explicitly designated pinned candidate commit for internal testing (not a moving main branch). Resolve the commit and retrieve the methodology and SKILL.md from that revision. If only a commit exists, use it; if no exac
+ADOPTION.md:16: A branch containing proposed changes is not an official release. Verify published release and tag before claiming adoption of an official new version.
+GOVERNANCE.md:8: Version the methodology and skill together initially. Use semantic versioning conventions (0.x experimental); document breaking changes, additions and fixes. Retain prior commits and evaluation results. Do not rewrite published history except where necessary t
+README.md:15: 1. Choose an official release tag, or an explicitly identified candidate commit for internal testing; read the methodology and skill from that same revision. This branch is a proposal, not a released version.
+evaluations/release-checklist.md:3: - All version-bearing files mark the candidate rc.1, not a released version
+evaluations/release-checklist.md:37: Restore original portable safeguards, correct adoption wording, retain previous test inputs and add organizational cases. See rc5-review.md. Maintainer explicitly authorizes merging the testing candidate before full external validation; no claim of demonstrate
+[site]/agent.txt:20: Some files at this commit still describe candidates as "internal testing" or
+[site]/agent.txt:22: experimental testing. It is not a tagged official release.
+[site]/agent.txt:29: NOT an official release. Efficacy and external installation unverified.
+[site]/agent.txt:30: 2. Official tagged release (alternative): v0.1.0
+
+== FINDINGS (raw, before second-method confirmation)
+{"check": "C8", "source": "[site]/app.js", "ref": "https://blog.tokunboelegbe.com", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C8", "source": "[site]/app.js", "ref": "https://c--706679a7-188d-4ca0-8de9-bd53ec21dc66-prod.lovable.cloud", "problem": "link not OK (FAIL)", "evidence": "HTTP 404"}
+{"check": "C1", "source": "REFERENCES.md:10", "ref": "https://doi.org/10.1093/qje/qjae044", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C1", "source": "REFERENCES.md:8", "ref": "https://doi.org/10.1136/amiajnl-2011-000089", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C1", "source": "REFERENCES.md:9", "ref": "https://doi.org/10.1145/3449287", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C8", "source": "[site]/app.js", "ref": "https://lovable.dev", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C1", "source": "INSTALL.md:7", "ref": "https://support.google.com/gemini/answer/15146780", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 429"}
+{"check": "C8", "source": "[site]/app.js", "ref": "https://tokunboelegbe.medium.com", "problem": "link not OK (INDETERMINATE)", "evidence": "HTTP 403"}
+{"check": "C4", "source": "[site]/agent.txt:36", "ref": "4916781ac6b27157c84014579f0ffc9f659cef87", "problem": "label v0.1.1-rc.4 on line but commit has version 0.1.1-rc.2/0.1.1-rc.2", "evidence": "4916781ac6b27157c84014579f0ffc9f659cef87; v0.1.1-rc.4 commit"}
+total raw findings: 9
