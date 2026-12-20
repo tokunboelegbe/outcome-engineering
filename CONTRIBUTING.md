@@ -22,3 +22,5 @@ When an agent encounters a wrong goal, failed proxy, escaped verifier error, mis
 
 ## Start with value, then contribute
 Try one actual task first. If it helps, repeat it. Report feedback privately using the [website feedback inbox](https://tokunboelegbe.com/outcomeengineering); name/contact optional where the interface permits. Share a [public trial report](.github/ISSUE_TEMPLATE/trial-report.md) only if you choose. Pre-use confusion and negative, neutral and positive feedback all matter. Never pressure users for public attribution, a star, or a testimonial. Report outcomes and evidence only at the level authorized. Publication requires explicit consent and review; no automatic reporting. See the [maintainer pathway](GOVERNANCE.md#path-to-maintainership).
+
+Optional feedback stages: discovered, considered but not tried, attempted, applied, repeated, stopped. Record stage, reason, intended outcome, actual result if known, friction, attempted remedy and unknowns only when volunteered. No feedback requirement or automatic collection.
