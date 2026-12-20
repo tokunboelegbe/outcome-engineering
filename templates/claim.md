@@ -1,7 +1,7 @@
 # Consequential claim record (example format)
 Use inline annotations or existing records for simple work; use linked versioned records where reconstruction matters. Unknown values remain unknown. Do not invent dates or evidence.
 
-- Claim ID and version; exact claim and scope.
+- Claim ID and version; exact claim and scope, assumptions, applicable contexts and exclusions where material.
 - Evidence status: verified / reported / inferred / assumed / hypothesis / unknown. Record conflicts separately. Verified means checked against identified evidence within stated scope, not guaranteed true.
 - Evidence reference(s), source authority, version or snapshot where authorized, source publication date if known.
 - Recorded at: actual entry time into this system.

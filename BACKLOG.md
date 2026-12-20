@@ -12,7 +12,6 @@ Capture ideas without committing to build. Revisit when evidence changes.
 | Dedicated organizational world model | Block practitioner proposal | repeated knowledge or coordination failures not solved by existing systems | deferred |
 | Alternative organizational structures | Block practitioner proposal | measured overhead and accountable safe pilot | deferred |
 | Capability composition tooling | design hypothesis | repeated inability to reuse capabilities safely | deferred |
-
 | Publish consented production application evidence | founder reports significant benefits and positive private feedback; public disclosure is often unwelcome | authorized receipts and baseline/outcome measures | prioritized |
-| Recruit additional maintainers | founder cannot maintain alone | qualified willing contributors and governance review | prioritized |
+| Recruit additional maintainers | succession and scalable stewardship are desirable; governance currently founder-led | qualified willing contributors and appropriate governance transition | prioritized |
 | Cross-model adoption communication tests | observed misleading first-use summary | fresh sessions on exact pinned candidate | prioritized |
