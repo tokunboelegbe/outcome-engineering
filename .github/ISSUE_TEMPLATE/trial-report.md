@@ -24,6 +24,12 @@ assignees: ''
 
 **Compared with your usual way?** (optional) Not compared / better / same / worse
 
+**Experiment type** (optional): Single run / Normal usage vs Outcome Engineering / Existing workflow vs workflow plus Outcome Engineering / Other
+
+**Exact revision** (optional): tag or commit SHA, if not already given above
+
+**Grading blinded and randomized?** (optional): Yes / No / Partial / Not applicable
+
 **Evidence** (optional: link, screenshot, or short sanitized excerpt)
 
 **Anything confusing about getting started?** (optional)

@@ -39,7 +39,19 @@ Before finishing, check your result against my criteria and tell me which checks
 Prefer the official v0.1.0 release? Swap in:
 `https://raw.githubusercontent.com/tokunboelegbe/outcome-engineering/686103708bb79199e0d67a2b8778cb2b62807661/skills/outcome-engineering/SKILL.md`
 
-**Optional comparison (adds ~10 minutes):** run the same task and criteria in a second fresh chat *without* the skill, and judge both results against the same checks. Hide which is which if you can.
+**Optional comparison:** skip this if you only want the single-run trial above. Predefined acceptance criteria and required evidence are already important parts of Outcome Engineering, so a fair control run should match how you would normally ask for the work.
+
+If you compare, choose one of these experiments (or run both). Write grading criteria privately *before* running either agent. Keep those criteria out of the normal-use prompt, and judge both outputs afterward against them.
+
+**Shared setup for either experiment:** use a fresh session for each run. Keep the same model, tools, inputs and budget. Record the exact framework revision used (tag or commit). After both runs finish, anonymize the outputs and randomize their order. Grade against your private criteria. Use independent blinded grading where possible. A negative or "no difference" result is useful evidence.
+
+**1. Normal agent usage vs Outcome Engineering** (adds ~10 minutes)
+
+The run without the skill receives only the task, asked the way you would normally ask it. Do not put the pass/fail criteria, extra verification checklists, or Outcome Engineering rules in that prompt. The Outcome Engineering run can follow the trial prompt in step 3. Judge both outputs afterward against the private grading criteria.
+
+**2. Strong existing engineering workflow vs that workflow plus Outcome Engineering** (adds ~10 minutes)
+
+Use this when you already have a strong workflow, such as a ticket with acceptance tests, a review checklist, or a documented process. Both runs follow that same existing workflow. Only the second run adds Outcome Engineering. Judge both outputs afterward against the private grading criteria.
 
 ## 4. Fill in the scorecard (2 minutes)
 
