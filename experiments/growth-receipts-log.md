@@ -127,7 +127,7 @@ GitHub homepage URL and topics remain unset because the GitHub connector does no
 
 ### Platform guardrails
 
-External X posts and GitHub merges require human approval/taps. Drafting and execution can be autonomous; publishing is human-in-the-loop.
+At this recorded checkpoint, the executor reported that its external X posts and GitHub merges required human approval/taps. This was a platform/session constraint, not a universal future methodology review rule. Actual external actions continue to require valid authorization and platform controls; framework merge/publication follows [current governance](../GOVERNANCE.md).
 
 ---
 

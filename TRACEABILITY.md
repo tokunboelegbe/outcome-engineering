@@ -1,4 +1,4 @@
-# Traceability v0.1.1-rc.10 (proposed)
+# Traceability v0.1.1
 Capture sufficient provenance to reproduce or diagnose consequential outcomes, proportionate to risk. Align with existing OpenTelemetry GenAI conventions when instrumentation is available; this is an application record, not a replacement telemetry standard.
 
 | Field | Meaning |
@@ -43,3 +43,6 @@ For consequential discrepancies link the original stated goal, validated benefic
 
 ## Optional portable intelligence and binding evidence
 Use existing source_refs, tool_versions, actor_role, verification, failures and improvement_refs or linked records to retain the specific intelligence version, applicability decision and evidence, actual selected role/resource/version, authority and reason for fixed or dynamic binding, and material changes/revalidation. Preserve historical selection; do not overwrite a past run with today's mapping. Where no suitable binding exists, capture the blocker and safe next action. No mandatory new run keys.
+
+## Framework release decision evidence
+For consequential methodology updates link the recorded maintainer decision and scope, risk rationale, relevant checks (actual, deferred, not run), limitations, exact merged revision, tag and publication receipt. Distinguish authorized publication from independent validation and operational safety approval. Use existing records; no new mandatory run keys.

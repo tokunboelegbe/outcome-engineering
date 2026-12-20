@@ -22,6 +22,8 @@ Keep intelligence portable: define the outcome, rules, rationale and when they a
 
 Consequential specifications and decisions distinguish verified claims from assumptions and retain dated evidence, validity and decision-time knowledge. See the [claim record](templates/claim.md).
 
+The founding maintainer can incorporate practitioner lessons and publish experimental updates using proportionate checks; independent tests establish confidence, not permission to publish every revision. [Governance](GOVERNANCE.md) separates publication from validated effectiveness and production authorization.
+
 ## Start here
 1. Choose an official release tag, or an explicitly identified candidate commit for authorized testing; read the methodology and skill from that same revision. Verify release status before claiming a candidate is released.
 2. Retrieve the standalone [skill](skills/outcome-engineering/SKILL.md) as plain text (no clone, dependencies or code execution required). Follow [adoption guidance](ADOPTION.md): install where supported, or apply the full skill in the current session. Verify persistence separately.
@@ -29,7 +31,7 @@ Consequential specifications and decisions distinguish verified claims from assu
 4. Compare results with and without the skill using the [evaluation protocol](evaluations/README.md) and [ready-to-run test pack](evaluations/test-pack.md).
 5. Record consequential runs using [traceability](TRACEABILITY.md), and propose improvements through [contributions](CONTRIBUTING.md) using the [portable proposal](templates/proposal.md).
 
-The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. Version note: v0.1.1-rc.10 is a public candidate, not the official stable release or a certification. [Evaluation records and limitations](evaluations/README.md) distinguish reported practical benefits from comparative findings. No automated telemetry is included.
+The skill is not a security boundary. Enforce critical permissions and rules in software. No model or review method guarantees correctness. Version note: v0.1.1 is experimental, not a certification or a claim of demonstrated effectiveness. Verify the [release and tag](https://github.com/tokunboelegbe/outcome-engineering/releases) before calling any revision published. [Evaluation records and limitations](evaluations/README.md) distinguish reported practical benefits from comparative findings. No automated telemetry is included.
 
 [Installation](INSTALL.md) · [Idea backlog](BACKLOG.md) · [References](REFERENCES.md) · [Governance](GOVERNANCE.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
 

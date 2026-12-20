@@ -16,3 +16,5 @@ Source: sponsor-supplied Claude independent review of PR #1 at f6d3776; model se
 | 11 Artifacts | evidence or receipt required | blocked-submission reruns |
 
 No finding is marked proven resolved until relevant retesting passes. Claude's original review is a challenge of the earlier revision, not of this candidate.
+
+Historical review disposition for the stated revision. Its recorded non-drafter challenge requirement is preserved as history and superseded for future experimental methodology releases by [current governance](../GOVERNANCE.md).

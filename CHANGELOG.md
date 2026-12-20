@@ -1,10 +1,11 @@
 # Changelog
 
-## 0.1.1-rc.10 — portable intelligence and dynamic binding (proposed)
+## 0.1.1 — portable intelligence and founder-led, proportionate governance (experimental)
 - Add a cross-cutting principle: capture the enduring purpose, rationale, rules, applicability and exclusions independently of incidental implementations.
 - Resolve authorized current context and compatible bindings when needed; preserve mandatory fixed dependencies and pin consequential selections for traceability. Prefer no use or a simpler approach when appropriate.
 - Integrate the rule into the standalone skill, lifecycle, capability and claim templates, adoption, optional traceability, worked example and synthetic evaluation specifications.
-- Preserve the existing ten principles and stages, earlier cases, release history and safeguards. No independently tested behavioral improvement or official release claimed.
+- Preserve the existing ten principles and stages, earlier cases, release history and safeguards. No independently tested behavioral improvement claimed.
+- Distinguish maintainer publication authority, risk-based review, validated efficacy and production authorization. Record founder authorization, keep agents bound to the scope of explicit delegation, preserve platform and domain gates, and verify release receipts. Audit current rules against historic records and add governance regressions AQ–AT. See [governance audit](evaluations/governance-audit-2026-12-20.md).
 
 ## 0.1.1-rc.9 — show, don't tell (candidate)
 - Carry forward rc.6–8 temporal evidence, target-specific assurance, continuity, sandbox, approval capabilities, goal validation, recipe qualification and incident learning.

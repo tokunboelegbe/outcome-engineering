@@ -19,6 +19,8 @@ Confirmed causes vs hypotheses.
 ## Expected benefit, risks and affected files
 ## Verification plan, baseline and results
 Mark not run when appropriate; define success and failure.
+## Maintainer decision and release scope (if applicable)
+Record the authorized decision, risk, checks run and deferred, rationale, unresolved limitations, operational exclusions, allowed implementation/merge/publication actions and release receipt. Do not treat publication as validation or standing proposal authority as release authority.
 ## Follow-up owner and closure criteria
 
 ## Standing submission authorization (only if applicable)
